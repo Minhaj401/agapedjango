@@ -28,18 +28,18 @@ load_dotenv(BASE_DIR / '.env')
 from django.core.management.utils import get_random_secret_key
 from django.core.exceptions import ImproperlyConfigured
 
+# SECURITY WARNING: don't run with debug turned on in production!
+DEBUG = os.getenv('DEBUG', 'False') == 'True'
+
 # Load SECRET_KEY only from environment. For development (DEBUG=True) generate
 # a temporary random key if it's missing. In production (DEBUG=False) fail fast
 # to avoid running with a known or committed key.
 SECRET_KEY = os.getenv('SECRET_KEY')
 if not SECRET_KEY:
-    if os.getenv('DEBUG', 'True') == 'True':
+    if DEBUG:
         SECRET_KEY = get_random_secret_key()
     else:
         raise ImproperlyConfigured('The SECRET_KEY environment variable is required in production.')
-
-# SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = os.getenv('DEBUG', 'True') == 'True'
 
 ALLOWED_HOSTS = os.getenv('ALLOWED_HOSTS', 'localhost').split(',')
 
