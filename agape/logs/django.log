@@ -643,3 +643,11 @@
 2025-10-02 15:45:04,603 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
 2025-10-02 15:53:50,561 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\agape\settings.py changed, reloading.
 2025-10-02 15:53:51,811 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-10-02 19:39:31,828 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\agape\settings.py changed, reloading.
+2025-10-02 19:39:33,480 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-10-02 19:39:42,938 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\agape\settings.py changed, reloading.
+2025-10-02 19:39:43,836 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-10-02 19:40:05,159 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\agape\settings.py changed, reloading.
+2025-10-02 19:40:06,203 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-10-02 19:46:20,884 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-10-02 19:46:55,772 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
