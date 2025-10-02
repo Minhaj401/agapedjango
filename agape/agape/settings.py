@@ -59,6 +59,8 @@ INSTALLED_APPS = ['jazzmin',
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
+    # WhiteNoise middleware serves static files in production without a separate web server
+    'whitenoise.middleware.WhiteNoiseMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
     'django.middleware.common.CommonMiddleware',
     'django.middleware.csrf.CsrfViewMiddleware',
@@ -193,6 +195,10 @@ JAZZMIN_UI_TWEAKS = {
 }
 STATIC_URL = '/static/'
 STATIC_ROOT = BASE_DIR / 'staticfiles'
+
+# Use WhiteNoise storage to serve compressed files with hashed names in production.
+# This improves caching and ensures collectstatic builds a manifest for stable file names.
+STATICFILES_STORAGE = 'whitenoise.storage.CompressedManifestStaticFilesStorage'
 
 # Logging: console + rotating file handler
 LOG_DIR = BASE_DIR / 'logs'
