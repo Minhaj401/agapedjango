@@ -1,0 +1,161 @@
+[
+  {
+    "model": "quiz.question",
+    "pk": 1,
+    "fields": { "text": "How do you typically react to new situations or environments?" }
+  },
+  { "model": "quiz.option", "pk": 1, "fields": { "question": 1, "text": "Embrace them with enthusiasm", "openness": 3, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 2 } },
+  { "model": "quiz.option", "pk": 2, "fields": { "question": 1, "text": "Approach cautiously but openly", "openness": 2, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 2 } },
+  { "model": "quiz.option", "pk": 3, "fields": { "question": 1, "text": "Prefer familiar situations", "openness": 1, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 1 } },
+  { "model": "quiz.option", "pk": 4, "fields": { "question": 1, "text": "Feel anxious about changes", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+
+  {
+    "model": "quiz.question",
+    "pk": 2,
+    "fields": { "text": "When working on tasks, how do you prefer to organize your approach?" }
+  },
+  { "model": "quiz.option", "pk": 5, "fields": { "question": 2, "text": "Detailed planning and schedules", "openness": 0, "conscientiousness": 3, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 6, "fields": { "question": 2, "text": "Flexible but structured approach", "openness": 0, "conscientiousness": 2, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 7, "fields": { "question": 2, "text": "Go with the flow", "openness": 0, "conscientiousness": 1, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 8, "fields": { "question": 2, "text": "Minimal planning", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+
+  {
+    "model": "quiz.question",
+    "pk": 3,
+    "fields": { "text": "How do you usually spend your free time?" }
+  },
+  { "model": "quiz.option", "pk": 9, "fields": { "question": 3, "text": "Socializing with many people", "openness": 0, "conscientiousness": 0, "extraversion": 3, "agreeableness": 0, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 10, "fields": { "question": 3, "text": "Small group activities", "openness": 0, "conscientiousness": 0, "extraversion": 2, "agreeableness": 0, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 11, "fields": { "question": 3, "text": "Mix of social and alone time", "openness": 0, "conscientiousness": 0, "extraversion": 1, "agreeableness": 0, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 12, "fields": { "question": 3, "text": "Mostly solitary activities", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+
+  {
+    "model": "quiz.question",
+    "pk": 4,
+    "fields": { "text": "When someone disagrees with you, how do you typically respond?" }
+  },
+  { "model": "quiz.option", "pk": 13, "fields": { "question": 4, "text": "Try to understand their perspective", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 3, "emotional_stability": 2 } },
+  { "model": "quiz.option", "pk": 14, "fields": { "question": 4, "text": "Defend your position calmly", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 2, "emotional_stability": 3 } },
+  { "model": "quiz.option", "pk": 15, "fields": { "question": 4, "text": "Become frustrated but listen", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 1, "emotional_stability": 1 } },
+  { "model": "quiz.option", "pk": 16, "fields": { "question": 4, "text": "Strongly defend your view", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+
+  {
+    "model": "quiz.question",
+    "pk": 5,
+    "fields": { "text": "How do you handle unexpected challenges?" }
+  },
+  { "model": "quiz.option", "pk": 17, "fields": { "question": 5, "text": "See them as opportunities", "openness": 2, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 3 } },
+  { "model": "quiz.option", "pk": 18, "fields": { "question": 5, "text": "Stay calm and analyze", "openness": 2, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 2 } },
+  { "model": "quiz.option", "pk": 19, "fields": { "question": 5, "text": "Feel stressed but cope", "openness": 1, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 1 } },
+  { "model": "quiz.option", "pk": 20, "fields": { "question": 5, "text": "Become overwhelmed", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+
+  {
+    "model": "quiz.question",
+    "pk": 6,
+    "fields": { "text": "When working on a project, what matters most to you?" }
+  },
+  { "model": "quiz.option", "pk": 21, "fields": { "question": 6, "text": "Following the plan exactly", "openness": 0, "conscientiousness": 3, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 22, "fields": { "question": 6, "text": "Meeting goals while being flexible", "openness": 0, "conscientiousness": 2, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 23, "fields": { "question": 6, "text": "Enjoying the process", "openness": 0, "conscientiousness": 1, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 24, "fields": { "question": 6, "text": "Getting it done quickly", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+
+  {
+    "model": "quiz.question",
+    "pk": 7,
+    "fields": { "text": "How do you prefer to make decisions?" }
+  },
+  { "model": "quiz.option", "pk": 25, "fields": { "question": 7, "text": "Consider everyone's feelings", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 3, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 26, "fields": { "question": 7, "text": "Balance logic and emotions", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 2, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 27, "fields": { "question": 7, "text": "Focus on facts only", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 1, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 28, "fields": { "question": 7, "text": "Trust your instincts", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+
+  {
+    "model": "quiz.question",
+    "pk": 8,
+    "fields": { "text": "What's your approach to trying new things?" }
+  },
+  { "model": "quiz.option", "pk": 29, "fields": { "question": 8, "text": "Actively seek new experiences", "openness": 3, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 30, "fields": { "question": 8, "text": "Open to suggestions", "openness": 2, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 31, "fields": { "question": 8, "text": "Need convincing", "openness": 1, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 32, "fields": { "question": 8, "text": "Prefer familiar routines", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+
+  {
+    "model": "quiz.question",
+    "pk": 9,
+    "fields": { "text": "In group settings, how do you typically behave?" }
+  },
+  { "model": "quiz.option", "pk": 33, "fields": { "question": 9, "text": "Take the lead naturally", "openness": 0, "conscientiousness": 0, "extraversion": 3, "agreeableness": 0, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 34, "fields": { "question": 9, "text": "Contribute actively", "openness": 0, "conscientiousness": 0, "extraversion": 2, "agreeableness": 0, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 35, "fields": { "question": 9, "text": "Participate when asked", "openness": 0, "conscientiousness": 0, "extraversion": 1, "agreeableness": 0, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 36, "fields": { "question": 9, "text": "Observe quietly", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+
+  {
+    "model": "quiz.question",
+    "pk": 10,
+    "fields": { "text": "How do you handle conflicts?" }
+  },
+  { "model": "quiz.option", "pk": 37, "fields": { "question": 10, "text": "Seek compromise actively", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 3, "emotional_stability": 2 } },
+  { "model": "quiz.option", "pk": 38, "fields": { "question": 10, "text": "Listen and discuss calmly", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 2, "emotional_stability": 3 } },
+  { "model": "quiz.option", "pk": 39, "fields": { "question": 10, "text": "Try to avoid them", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 1, "emotional_stability": 1 } },
+  { "model": "quiz.option", "pk": 40, "fields": { "question": 10, "text": "Stand your ground firmly", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+
+  {
+    "model": "quiz.question",
+    "pk": 11,
+    "fields": { "text": "How do you approach deadlines and commitments?" }
+  },
+  { "model": "quiz.option", "pk": 41, "fields": { "question": 11, "text": "Always ahead of schedule", "openness": 0, "conscientiousness": 3, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 42, "fields": { "question": 11, "text": "Usually on time", "openness": 0, "conscientiousness": 2, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 43, "fields": { "question": 11, "text": "Sometimes cut it close", "openness": 0, "conscientiousness": 1, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 44, "fields": { "question": 11, "text": "Often need extensions", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+
+  {
+    "model": "quiz.question",
+    "pk": 12,
+    "fields": { "text": "How do you handle stress?" }
+  },
+  { "model": "quiz.option", "pk": 45, "fields": { "question": 12, "text": "Stay calm and focused", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 3 } },
+  { "model": "quiz.option", "pk": 46, "fields": { "question": 12, "text": "Feel pressure but manage", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 2 } },
+  { "model": "quiz.option", "pk": 47, "fields": { "question": 12, "text": "Become anxious but cope", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 1 } },
+  { "model": "quiz.option", "pk": 48, "fields": { "question": 12, "text": "Get overwhelmed easily", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+
+  {
+    "model": "quiz.question",
+    "pk": 13,
+    "fields": { "text": "What's your preferred learning style?" }
+  },
+  { "model": "quiz.option", "pk": 49, "fields": { "question": 13, "text": "Explore multiple approaches", "openness": 3, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 50, "fields": { "question": 13, "text": "Follow structured methods", "openness": 2, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 51, "fields": { "question": 13, "text": "Learn through practice", "openness": 1, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 52, "fields": { "question": 13, "text": "Stick to basics", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+
+  {
+    "model": "quiz.question",
+    "pk": 14,
+    "fields": { "text": "How do you prefer to spend weekends?" }
+  },
+  { "model": "quiz.option", "pk": 53, "fields": { "question": 14, "text": "Large social gatherings", "openness": 0, "conscientiousness": 0, "extraversion": 3, "agreeableness": 0, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 54, "fields": { "question": 14, "text": "Small group activities", "openness": 0, "conscientiousness": 0, "extraversion": 2, "agreeableness": 0, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 55, "fields": { "question": 14, "text": "Mix of social and alone time", "openness": 0, "conscientiousness": 0, "extraversion": 1, "agreeableness": 0, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 56, "fields": { "question": 14, "text": "Quiet time alone", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+
+  {
+    "model": "quiz.question",
+    "pk": 15,
+    "fields": { "text": "When someone needs help, how do you respond?" }
+  },
+  { "model": "quiz.option", "pk": 57, "fields": { "question": 15, "text": "Drop everything to help", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 3, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 58, "fields": { "question": 15, "text": "Help if you can", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 2, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 59, "fields": { "question": 15, "text": "Help if asked directly", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 1, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 60, "fields": { "question": 15, "text": "Suggest other resources", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+
+  {
+    "model": "quiz.question",
+    "pk": 16,
+    "fields": { "text": "How do you keep your personal space?" }
+  },
+  { "model": "quiz.option", "pk": 61, "fields": { "question": 16, "text": "Extremely organized", "openness": 0, "conscientiousness": 3, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 62, "fields": { "question": 16, "text": "Generally tidy", "openness": 0, "conscientiousness": 2, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 63, "fields": { "question": 16, "text": "Somewhat cluttered", "openness": 0, "conscientiousness": 1, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } },
+  { "model": "quiz.option", "pk": 64, "fields": { "question": 16, "text": "Very disorganized", "openness": 0, "conscientiousness": 0, "extraversion": 0, "agreeableness": 0, "emotional_stability": 0 } }
+]
