@@ -1,0 +1,581 @@
+[2025-10-02 01:03:58,874] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2025-10-02 01:05:49,235] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2025-10-02 01:06:02,047] INFO quiz: Quiz list requested
+[2025-10-02 01:06:02,100] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:02,603] INFO quiz: Quiz list requested
+[2025-10-02 01:06:02,644] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:03,148] INFO quiz: Quiz list requested
+[2025-10-02 01:06:03,197] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:03,705] INFO quiz: Quiz list requested
+[2025-10-02 01:06:03,759] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:04,265] INFO quiz: Quiz list requested
+[2025-10-02 01:06:04,312] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:04,816] INFO quiz: Quiz list requested
+[2025-10-02 01:06:04,859] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:05,363] INFO quiz: Quiz list requested
+[2025-10-02 01:06:05,409] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:05,913] INFO quiz: Quiz list requested
+[2025-10-02 01:06:06,070] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:06,577] INFO quiz: Quiz list requested
+[2025-10-02 01:06:06,628] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:07,134] INFO quiz: Quiz list requested
+[2025-10-02 01:06:07,185] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:07,689] INFO quiz: Quiz list requested
+[2025-10-02 01:06:07,731] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:08,238] INFO quiz: Quiz list requested
+[2025-10-02 01:06:08,297] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:08,803] INFO quiz: Quiz list requested
+[2025-10-02 01:06:08,853] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:09,357] INFO quiz: Quiz list requested
+[2025-10-02 01:06:09,401] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:09,905] INFO quiz: Quiz list requested
+[2025-10-02 01:06:09,947] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:10,451] INFO quiz: Quiz list requested
+[2025-10-02 01:06:10,506] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:11,012] INFO quiz: Quiz list requested
+[2025-10-02 01:06:11,060] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:11,563] INFO quiz: Quiz list requested
+[2025-10-02 01:06:11,713] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:12,220] INFO quiz: Quiz list requested
+[2025-10-02 01:06:12,270] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:12,774] INFO quiz: Quiz list requested
+[2025-10-02 01:06:12,813] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:13,317] INFO quiz: Quiz list requested
+[2025-10-02 01:06:13,361] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:13,864] INFO quiz: Quiz list requested
+[2025-10-02 01:06:14,020] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:14,523] INFO quiz: Quiz list requested
+[2025-10-02 01:06:14,565] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:15,070] INFO quiz: Quiz list requested
+[2025-10-02 01:06:15,114] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:15,630] INFO quiz: Quiz list requested
+[2025-10-02 01:06:15,693] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:16,197] INFO quiz: Quiz list requested
+[2025-10-02 01:06:16,242] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:16,745] INFO quiz: Quiz list requested
+[2025-10-02 01:06:16,784] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:17,291] INFO quiz: Quiz list requested
+[2025-10-02 01:06:17,338] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:17,844] INFO quiz: Quiz list requested
+[2025-10-02 01:06:17,894] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:18,397] INFO quiz: Quiz list requested
+[2025-10-02 01:06:18,439] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:18,943] INFO quiz: Quiz list requested
+[2025-10-02 01:06:18,989] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:19,492] INFO quiz: Quiz list requested
+[2025-10-02 01:06:19,542] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:20,045] INFO quiz: Quiz list requested
+[2025-10-02 01:06:20,097] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:20,602] INFO quiz: Quiz list requested
+[2025-10-02 01:06:20,646] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:21,149] INFO quiz: Quiz list requested
+[2025-10-02 01:06:21,302] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:21,808] INFO quiz: Quiz list requested
+[2025-10-02 01:06:21,857] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:22,361] INFO quiz: Quiz list requested
+[2025-10-02 01:06:22,522] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:23,026] INFO quiz: Quiz list requested
+[2025-10-02 01:06:23,074] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:23,581] INFO quiz: Quiz list requested
+[2025-10-02 01:06:23,627] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:24,134] INFO quiz: Quiz list requested
+[2025-10-02 01:06:24,177] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:24,680] INFO quiz: Quiz list requested
+[2025-10-02 01:06:24,728] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:25,234] INFO quiz: Quiz list requested
+[2025-10-02 01:06:25,280] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:25,785] INFO quiz: Quiz list requested
+[2025-10-02 01:06:25,828] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:26,335] INFO quiz: Quiz list requested
+[2025-10-02 01:06:26,382] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:26,888] INFO quiz: Quiz list requested
+[2025-10-02 01:06:26,933] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:27,439] INFO quiz: Quiz list requested
+[2025-10-02 01:06:27,484] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:27,988] INFO quiz: Quiz list requested
+[2025-10-02 01:06:28,041] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:28,544] INFO quiz: Quiz list requested
+[2025-10-02 01:06:28,702] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:29,206] INFO quiz: Quiz list requested
+[2025-10-02 01:06:29,253] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:29,756] INFO quiz: Quiz list requested
+[2025-10-02 01:06:29,905] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:30,408] INFO quiz: Quiz list requested
+[2025-10-02 01:06:30,449] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:30,955] INFO quiz: Quiz list requested
+[2025-10-02 01:06:31,117] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:31,624] INFO quiz: Quiz list requested
+[2025-10-02 01:06:31,677] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:32,180] INFO quiz: Quiz list requested
+[2025-10-02 01:06:32,220] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:32,724] INFO quiz: Quiz list requested
+[2025-10-02 01:06:32,775] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:33,278] INFO quiz: Quiz list requested
+[2025-10-02 01:06:33,324] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:33,827] INFO quiz: Quiz list requested
+[2025-10-02 01:06:33,873] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:34,377] INFO quiz: Quiz list requested
+[2025-10-02 01:06:34,427] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:34,930] INFO quiz: Quiz list requested
+[2025-10-02 01:06:34,974] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:35,481] INFO quiz: Quiz list requested
+[2025-10-02 01:06:35,529] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:36,036] INFO quiz: Quiz list requested
+[2025-10-02 01:06:36,078] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:36,582] INFO quiz: Quiz list requested
+[2025-10-02 01:06:36,624] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:37,128] INFO quiz: Quiz list requested
+[2025-10-02 01:06:37,171] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:37,675] INFO quiz: Quiz list requested
+[2025-10-02 01:06:37,720] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:38,224] INFO quiz: Quiz list requested
+[2025-10-02 01:06:38,382] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:38,887] INFO quiz: Quiz list requested
+[2025-10-02 01:06:38,929] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:39,435] INFO quiz: Quiz list requested
+[2025-10-02 01:06:39,492] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:39,996] INFO quiz: Quiz list requested
+[2025-10-02 01:06:40,046] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:40,551] INFO quiz: Quiz list requested
+[2025-10-02 01:06:40,595] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:41,099] INFO quiz: Quiz list requested
+[2025-10-02 01:06:41,155] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:41,659] INFO quiz: Quiz list requested
+[2025-10-02 01:06:41,697] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:42,202] INFO quiz: Quiz list requested
+[2025-10-02 01:06:42,250] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:42,753] INFO quiz: Quiz list requested
+[2025-10-02 01:06:42,796] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:43,300] INFO quiz: Quiz list requested
+[2025-10-02 01:06:43,351] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:43,854] INFO quiz: Quiz list requested
+[2025-10-02 01:06:43,897] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:44,401] INFO quiz: Quiz list requested
+[2025-10-02 01:06:44,584] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:45,088] INFO quiz: Quiz list requested
+[2025-10-02 01:06:45,142] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:45,646] INFO quiz: Quiz list requested
+[2025-10-02 01:06:45,698] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:46,201] INFO quiz: Quiz list requested
+[2025-10-02 01:06:46,244] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:46,751] INFO quiz: Quiz list requested
+[2025-10-02 01:06:46,796] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:47,301] INFO quiz: Quiz list requested
+[2025-10-02 01:06:47,341] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:47,849] INFO quiz: Quiz list requested
+[2025-10-02 01:06:47,898] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:48,405] INFO quiz: Quiz list requested
+[2025-10-02 01:06:48,570] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:49,074] INFO quiz: Quiz list requested
+[2025-10-02 01:06:49,120] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:49,624] INFO quiz: Quiz list requested
+[2025-10-02 01:06:49,666] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:50,170] INFO quiz: Quiz list requested
+[2025-10-02 01:06:50,215] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:50,719] INFO quiz: Quiz list requested
+[2025-10-02 01:06:50,765] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:51,270] INFO quiz: Quiz list requested
+[2025-10-02 01:06:51,416] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:51,923] INFO quiz: Quiz list requested
+[2025-10-02 01:06:51,972] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:52,479] INFO quiz: Quiz list requested
+[2025-10-02 01:06:52,529] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:53,037] INFO quiz: Quiz list requested
+[2025-10-02 01:06:53,087] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:53,592] INFO quiz: Quiz list requested
+[2025-10-02 01:06:53,643] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:54,149] INFO quiz: Quiz list requested
+[2025-10-02 01:06:54,195] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:06:54,700] INFO quiz: Quiz list requested
+[2025-10-02 01:06:54,749] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 01:18:49,327] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2025-10-02 01:20:10,311] INFO django.server: "GET /admin/ HTTP/1.1" 200 20214
+[2025-10-02 01:20:17,421] WARNING django.request: Not Found: /api/v1/employees
+[2025-10-02 01:20:17,422] WARNING django.server: "GET /api/v1/employees HTTP/1.1" 404 2747
+[2025-10-02 01:20:20,523] INFO django.server: "GET /api/quiz HTTP/1.1" 301 0
+[2025-10-02 01:20:20,605] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 01:20:20,960] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 36298
+[2025-10-02 01:20:21,212] INFO django.server: "GET /static/rest_framework/css/bootstrap.min.css HTTP/1.1" 200 121457
+[2025-10-02 01:20:21,213] INFO django.server: "GET /static/rest_framework/css/bootstrap-tweaks.css HTTP/1.1" 200 3426
+[2025-10-02 01:20:21,217] INFO django.server: "GET /static/rest_framework/css/default.css HTTP/1.1" 200 1152
+[2025-10-02 01:20:21,226] INFO django.server: "GET /static/rest_framework/css/prettify.css HTTP/1.1" 200 817
+[2025-10-02 01:20:21,275] INFO django.server: "GET /static/rest_framework/js/ajax-form.js HTTP/1.1" 200 3796
+[2025-10-02 01:20:21,278] INFO django.server: "GET /static/rest_framework/js/csrf.js HTTP/1.1" 200 1793
+[2025-10-02 01:20:21,280] INFO django.server: "GET /static/rest_framework/js/default.js HTTP/1.1" 200 1268
+[2025-10-02 01:20:21,282] INFO django.server: "GET /static/rest_framework/js/prettify-min.js HTTP/1.1" 200 13632
+[2025-10-02 01:20:21,294] INFO django.server: "GET /static/rest_framework/js/load-ajax-form.js HTTP/1.1" 200 59
+[2025-10-02 01:20:21,299] INFO django.server: "GET /static/rest_framework/js/bootstrap.min.js HTTP/1.1" 200 39680
+[2025-10-02 01:20:21,316] INFO django.server: "GET /static/rest_framework/js/jquery-3.7.1.min.js HTTP/1.1" 200 87533
+[2025-10-02 01:20:21,654] INFO django.server: "GET /static/rest_framework/img/grid.png HTTP/1.1" 200 1458
+[2025-10-02 01:20:51,867] INFO django.server: "GET /admin/ HTTP/1.1" 200 20214
+[2025-10-02 08:07:47,383] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2025-10-02 08:10:14,286] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2025-10-02 08:10:23,803] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:23,978] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:24,484] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:24,536] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:25,039] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:25,084] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:25,589] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:25,635] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:26,138] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:26,187] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:26,690] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:26,741] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:27,245] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:27,299] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:27,802] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:27,857] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:28,364] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:28,531] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:29,035] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:29,091] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:29,595] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:29,690] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:30,194] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:30,246] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:30,750] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:30,808] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:31,312] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:31,370] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:31,873] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:32,030] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:32,533] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:32,590] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:33,096] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:33,154] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:33,658] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:33,723] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:34,227] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:34,290] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:34,793] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:34,853] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:35,357] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:35,410] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:35,915] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:36,084] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:36,587] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:36,655] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:37,167] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:37,251] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:37,755] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:37,910] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:38,414] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:38,468] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:38,972] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:39,029] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:39,533] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:39,587] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:40,091] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:40,247] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:40,750] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:40,822] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:41,325] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:41,485] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:41,988] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:42,038] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:42,542] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:42,756] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:43,262] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:43,315] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:43,821] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:43,873] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:44,380] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:44,434] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:44,939] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:44,991] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:45,498] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:45,551] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:46,054] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:46,104] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:46,611] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:46,660] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:47,163] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:47,208] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:47,714] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:47,770] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:48,276] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:48,433] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:48,941] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:48,994] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:49,498] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:49,551] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:50,056] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:50,104] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:50,610] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:50,660] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:51,164] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:51,213] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:51,716] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:51,761] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:52,266] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:52,317] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:52,823] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:52,991] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:53,496] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:53,567] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:54,071] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:54,145] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:54,651] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:54,801] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:55,304] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:55,355] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:55,860] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:55,910] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:56,414] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:56,565] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:57,070] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:57,122] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:57,626] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:57,674] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:58,178] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:58,330] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:58,834] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:58,879] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:59,382] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:59,429] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:10:59,935] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:10:59,984] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:11:00,488] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:11:00,644] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:11:01,150] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:11:01,201] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:11:01,705] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:11:01,752] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:11:02,257] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:11:02,303] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:11:02,807] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:11:02,856] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:11:03,359] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:11:03,511] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:11:04,015] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:11:04,060] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:11:04,565] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:11:04,611] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:40:04,323] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2025-10-02 08:40:44,959] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2025-10-02 08:40:50,817] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:40:50,870] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:40:51,374] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:40:51,529] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:40:52,036] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:40:52,087] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:40:52,593] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:40:52,644] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:40:53,148] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:40:53,294] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:40:53,799] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:40:53,848] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:40:54,352] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:40:54,397] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:40:54,901] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:40:54,948] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:40:55,454] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:40:55,500] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:40:56,006] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:40:56,060] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:40:56,567] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:40:56,735] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:40:57,239] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:40:57,287] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:40:57,793] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:40:57,842] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:40:58,348] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:40:58,399] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:40:58,903] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:40:58,950] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:40:59,456] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:40:59,502] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:00,005] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:00,051] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:00,557] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:00,606] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:01,112] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:01,282] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:01,788] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:01,841] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:02,348] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:02,395] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:02,900] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:03,073] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:03,576] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:03,619] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:04,123] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:04,170] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:04,677] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:04,728] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:05,232] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:05,386] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:05,889] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:05,933] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:06,439] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:06,488] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:06,991] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:07,034] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:07,540] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:07,594] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:08,100] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:08,152] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:08,658] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:08,710] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:09,215] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:09,381] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:09,887] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:09,939] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:10,443] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:10,492] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:10,997] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:11,049] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:11,556] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:11,607] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:12,112] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:12,160] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:12,665] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:12,731] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:13,235] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:13,399] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:13,903] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:13,954] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:14,458] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:14,502] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:15,008] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:15,064] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:15,570] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:15,732] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:16,236] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:16,285] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:16,789] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:16,840] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:17,347] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:17,410] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:17,914] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:18,071] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:18,578] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:18,737] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:19,241] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:19,287] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:19,790] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:19,837] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:20,343] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:20,394] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:20,900] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:20,953] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:21,459] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:21,514] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:22,021] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:22,174] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:22,678] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:22,724] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:23,228] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:23,292] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:23,796] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:23,846] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:24,350] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:24,406] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:24,910] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:24,962] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:25,465] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:25,512] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:26,016] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:26,066] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:26,570] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:26,613] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:27,118] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:27,167] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:27,674] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:27,725] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:28,232] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:28,288] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:28,795] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:28,846] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:29,352] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:29,407] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:29,911] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:29,961] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:30,467] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:30,524] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:31,030] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:31,085] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:31,592] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:31,642] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:32,145] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:32,300] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:32,806] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:32,856] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:33,361] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:33,413] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:33,919] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:33,970] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:34,474] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:34,527] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:35,033] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:35,090] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:35,594] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:35,640] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:36,145] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:36,292] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:36,795] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:36,841] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:37,346] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:37,399] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:37,902] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:37,955] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:38,458] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:38,506] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:39,012] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:39,061] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:39,565] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:39,607] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:40,111] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:40,159] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:40,665] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:40,712] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:41,217] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:41,269] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:41,775] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:41,825] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:42,330] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:42,377] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:41:42,881] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:41:42,924] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:45:39,339] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2025-10-02 08:46:18,660] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2025-10-02 08:47:29,871] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2025-10-02 08:47:41,340] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:47:41,392] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:47:41,896] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:47:41,945] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:47:42,449] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:47:42,611] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:47:43,164] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:47:43,217] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:47:43,725] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:47:43,778] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:47:44,282] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:47:44,342] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:47:44,846] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:47:44,896] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:47:45,399] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:47:45,573] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:47:46,076] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:47:46,229] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:47:46,733] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:47:46,781] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:47:47,285] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:47:47,333] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:47:47,837] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:47:47,991] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:47:48,496] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:47:48,549] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:47:49,055] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:47:49,104] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:47:49,608] INFO quiz: Quiz list requested ip=127.0.0.1
+[2025-10-02 08:47:49,758] INFO django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+[2025-10-02 08:48:24,692] INFO django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\agape\settings.py changed, reloading.
+[2025-10-02 08:48:25,670] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2025-10-02 08:59:25,285] INFO django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\quiz\views.py changed, reloading.
+[2025-10-02 08:59:26,399] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2025-10-02 08:59:31,622] INFO django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\quiz\views.py changed, reloading.
+[2025-10-02 08:59:32,571] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2025-10-02 09:00:33,301] INFO django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\agape\settings.py changed, reloading.
+2025-10-02 09:02:24,219 [INFO] django.utils.autoreload: Watching for file changes with StatReloader

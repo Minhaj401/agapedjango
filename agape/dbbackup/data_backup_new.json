@@ -1,0 +1,596 @@
+[
+{
+  "model": "auth.permission",
+  "pk": 1,
+  "fields": {
+    "name": "Can add log entry",
+    "content_type": 1,
+    "codename": "add_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 2,
+  "fields": {
+    "name": "Can change log entry",
+    "content_type": 1,
+    "codename": "change_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 3,
+  "fields": {
+    "name": "Can delete log entry",
+    "content_type": 1,
+    "codename": "delete_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 4,
+  "fields": {
+    "name": "Can view log entry",
+    "content_type": 1,
+    "codename": "view_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 5,
+  "fields": {
+    "name": "Can add permission",
+    "content_type": 2,
+    "codename": "add_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 6,
+  "fields": {
+    "name": "Can change permission",
+    "content_type": 2,
+    "codename": "change_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 7,
+  "fields": {
+    "name": "Can delete permission",
+    "content_type": 2,
+    "codename": "delete_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 8,
+  "fields": {
+    "name": "Can view permission",
+    "content_type": 2,
+    "codename": "view_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 9,
+  "fields": {
+    "name": "Can add group",
+    "content_type": 3,
+    "codename": "add_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 10,
+  "fields": {
+    "name": "Can change group",
+    "content_type": 3,
+    "codename": "change_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 11,
+  "fields": {
+    "name": "Can delete group",
+    "content_type": 3,
+    "codename": "delete_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 12,
+  "fields": {
+    "name": "Can view group",
+    "content_type": 3,
+    "codename": "view_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 13,
+  "fields": {
+    "name": "Can add user",
+    "content_type": 4,
+    "codename": "add_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 14,
+  "fields": {
+    "name": "Can change user",
+    "content_type": 4,
+    "codename": "change_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 15,
+  "fields": {
+    "name": "Can delete user",
+    "content_type": 4,
+    "codename": "delete_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 16,
+  "fields": {
+    "name": "Can view user",
+    "content_type": 4,
+    "codename": "view_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 17,
+  "fields": {
+    "name": "Can add content type",
+    "content_type": 5,
+    "codename": "add_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 18,
+  "fields": {
+    "name": "Can change content type",
+    "content_type": 5,
+    "codename": "change_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 19,
+  "fields": {
+    "name": "Can delete content type",
+    "content_type": 5,
+    "codename": "delete_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 20,
+  "fields": {
+    "name": "Can view content type",
+    "content_type": 5,
+    "codename": "view_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 21,
+  "fields": {
+    "name": "Can add session",
+    "content_type": 6,
+    "codename": "add_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 22,
+  "fields": {
+    "name": "Can change session",
+    "content_type": 6,
+    "codename": "change_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 23,
+  "fields": {
+    "name": "Can delete session",
+    "content_type": 6,
+    "codename": "delete_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 24,
+  "fields": {
+    "name": "Can view session",
+    "content_type": 6,
+    "codename": "view_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 25,
+  "fields": {
+    "name": "Can add personality trait",
+    "content_type": 7,
+    "codename": "add_personalitytrait"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 26,
+  "fields": {
+    "name": "Can change personality trait",
+    "content_type": 7,
+    "codename": "change_personalitytrait"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 27,
+  "fields": {
+    "name": "Can delete personality trait",
+    "content_type": 7,
+    "codename": "delete_personalitytrait"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 28,
+  "fields": {
+    "name": "Can view personality trait",
+    "content_type": 7,
+    "codename": "view_personalitytrait"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 29,
+  "fields": {
+    "name": "Can add question",
+    "content_type": 8,
+    "codename": "add_question"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 30,
+  "fields": {
+    "name": "Can change question",
+    "content_type": 8,
+    "codename": "change_question"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 31,
+  "fields": {
+    "name": "Can delete question",
+    "content_type": 8,
+    "codename": "delete_question"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 32,
+  "fields": {
+    "name": "Can view question",
+    "content_type": 8,
+    "codename": "view_question"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 33,
+  "fields": {
+    "name": "Can add option",
+    "content_type": 9,
+    "codename": "add_option"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 34,
+  "fields": {
+    "name": "Can change option",
+    "content_type": 9,
+    "codename": "change_option"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 35,
+  "fields": {
+    "name": "Can delete option",
+    "content_type": 9,
+    "codename": "delete_option"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 36,
+  "fields": {
+    "name": "Can view option",
+    "content_type": 9,
+    "codename": "view_option"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 37,
+  "fields": {
+    "name": "Can add trait suggestion",
+    "content_type": 10,
+    "codename": "add_traitsuggestion"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 38,
+  "fields": {
+    "name": "Can change trait suggestion",
+    "content_type": 10,
+    "codename": "change_traitsuggestion"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 39,
+  "fields": {
+    "name": "Can delete trait suggestion",
+    "content_type": 10,
+    "codename": "delete_traitsuggestion"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 40,
+  "fields": {
+    "name": "Can view trait suggestion",
+    "content_type": 10,
+    "codename": "view_traitsuggestion"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 41,
+  "fields": {
+    "name": "Can add quiz result",
+    "content_type": 11,
+    "codename": "add_quizresult"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 42,
+  "fields": {
+    "name": "Can change quiz result",
+    "content_type": 11,
+    "codename": "change_quizresult"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 43,
+  "fields": {
+    "name": "Can delete quiz result",
+    "content_type": 11,
+    "codename": "delete_quizresult"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 44,
+  "fields": {
+    "name": "Can view quiz result",
+    "content_type": 11,
+    "codename": "view_quizresult"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 1,
+  "fields": {
+    "app_label": "admin",
+    "model": "logentry"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 2,
+  "fields": {
+    "app_label": "auth",
+    "model": "permission"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 3,
+  "fields": {
+    "app_label": "auth",
+    "model": "group"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 4,
+  "fields": {
+    "app_label": "auth",
+    "model": "user"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 5,
+  "fields": {
+    "app_label": "contenttypes",
+    "model": "contenttype"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 6,
+  "fields": {
+    "app_label": "sessions",
+    "model": "session"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 7,
+  "fields": {
+    "app_label": "quiz",
+    "model": "personalitytrait"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 8,
+  "fields": {
+    "app_label": "quiz",
+    "model": "question"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 9,
+  "fields": {
+    "app_label": "quiz",
+    "model": "option"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 10,
+  "fields": {
+    "app_label": "quiz",
+    "model": "traitsuggestion"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 11,
+  "fields": {
+    "app_label": "quiz",
+    "model": "quizresult"
+  }
+},
+{
+  "model": "quiz.personalitytrait",
+  "pk": "agreeableness",
+  "fields": {
+    "name": "Agreeableness",
+    "description": "Compassion and cooperation."
+  }
+},
+{
+  "model": "quiz.personalitytrait",
+  "pk": "conscientiousness",
+  "fields": {
+    "name": "Conscientiousness",
+    "description": "Organization and responsibility."
+  }
+},
+{
+  "model": "quiz.personalitytrait",
+  "pk": "emotional_stability",
+  "fields": {
+    "name": "Emotional Stability",
+    "description": "Resilience and stress management."
+  }
+},
+{
+  "model": "quiz.personalitytrait",
+  "pk": "extraversion",
+  "fields": {
+    "name": "Extraversion",
+    "description": "Sociability and energy."
+  }
+},
+{
+  "model": "quiz.personalitytrait",
+  "pk": "openness",
+  "fields": {
+    "name": "Openness to Experience",
+    "description": "Curiosity and creativity."
+  }
+},
+{
+  "model": "quiz.traitsuggestion",
+  "pk": 1,
+  "fields": {
+    "trait": "openness",
+    "suggestions": [
+      "Try new activities or hobbies regularly",
+      "Read diverse genres of books or articles",
+      "Engage in creative activities",
+      "Travel to new places when possible",
+      "Learn about different cultures and perspectives"
+    ]
+  }
+},
+{
+  "model": "quiz.traitsuggestion",
+  "pk": 2,
+  "fields": {
+    "trait": "conscientiousness",
+    "suggestions": [
+      "Develop a daily routine and stick to it",
+      "Break large tasks into smaller, manageable steps",
+      "Use planning tools and calendars",
+      "Set specific, measurable goals",
+      "Practice time management techniques"
+    ]
+  }
+},
+{
+  "model": "quiz.traitsuggestion",
+  "pk": 3,
+  "fields": {
+    "trait": "extraversion",
+    "suggestions": [
+      "Join social groups or clubs aligned with your interests",
+      "Practice initiating conversations",
+      "Participate in group activities",
+      "Balance social time with alone time",
+      "Take small steps to be more outgoing"
+    ]
+  }
+},
+{
+  "model": "quiz.traitsuggestion",
+  "pk": 4,
+  "fields": {
+    "trait": "agreeableness",
+    "suggestions": [
+      "Practice active listening skills",
+      "Volunteer for community service",
+      "Show empathy in daily interactions",
+      "Practice conflict resolution skills",
+      "Express gratitude regularly"
+    ]
+  }
+},
+{
+  "model": "quiz.traitsuggestion",
+  "pk": 5,
+  "fields": {
+    "trait": "emotional_stability",
+    "suggestions": [
+      "Develop stress management techniques",
+      "Practice mindfulness or meditation",
+      "Maintain a regular exercise routine",
+      "Keep a mood journal",
+      "Learn relaxation techniques"
+    ]
+  }
+}
+]

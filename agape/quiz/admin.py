@@ -1,6 +1,11 @@
 from django.contrib import admin
 from .models import Question, Option, PersonalityTrait, TraitSuggestion, QuizResult
 
+# Customize admin site headers
+admin.site.site_header = "Quiz Administration"
+admin.site.site_title = "Quiz Admin"
+admin.site.index_title = "Quiz Management"
+
 class OptionInline(admin.TabularInline):
     model = Option
     extra = 4
