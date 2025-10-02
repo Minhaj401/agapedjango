@@ -2,9 +2,12 @@ from rest_framework.views import APIView
 from rest_framework.response import Response
 from rest_framework.decorators import api_view
 from rest_framework import status
+import logging
 from .models import Question, QuizResult
 from .serializers import QuestionSerializer
 from .analysis import analyze_quiz_responses
+
+logger = logging.getLogger(__name__)
 
 class QuizAPIView(APIView):
     """
@@ -13,6 +16,12 @@ class QuizAPIView(APIView):
     def get(self, request):
         questions = Question.objects.prefetch_related('options').all()
         serializer = QuestionSerializer(questions, many=True)
+        # Log basic request info for observability
+        try:
+            ip = request.META.get('REMOTE_ADDR') or request.META.get('HTTP_X_FORWARDED_FOR', '')
+        except Exception:
+            ip = ''
+        logger.info("Quiz list requested ip=%s count=%d", ip, len(serializer.data))
         return Response(serializer.data)
 
 class AnalyzeQuizView(APIView):
@@ -51,9 +60,18 @@ class AnalyzeQuizView(APIView):
                 dominant_trait=result['dominantTrait'],
                 suggestions=result['suggestions']
             )
+            # Log the successful analysis
+            try:
+                ip = request.META.get('REMOTE_ADDR') or request.META.get('HTTP_X_FORWARDED_FOR', '')
+            except Exception:
+                ip = ''
+            logger.info("Quiz analyzed name=%s age=%s responses_len=%d dominant=%s ip=%s",
+                        name, str(age), len(responses) if isinstance(responses, list) else 0,
+                        result.get('dominantTrait'), ip)
             
             return Response(result)
         except Exception as e:
+            logger.exception("Error analyzing quiz: %s", e)
             return Response(
                 {'error': str(e)},
                 status=status.HTTP_500_INTERNAL_SERVER_ERROR

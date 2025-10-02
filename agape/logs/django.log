@@ -580,3 +580,36 @@
 [2025-10-02 09:00:33,301] INFO django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\agape\settings.py changed, reloading.
 2025-10-02 09:02:24,219 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
 2025-10-02 09:32:11,226 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\quiz\admin.py changed, reloading.
+2025-10-02 09:46:11,253 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-10-02 09:50:27,208 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\agape\settings.py changed, reloading.
+2025-10-02 09:50:29,618 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-10-02 09:58:06,431 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-10-02 09:58:13,558 [WARNING] django.request: Not Found: /
+2025-10-02 09:58:13,560 [WARNING] django.server: "GET / HTTP/1.1" 404 2303
+2025-10-02 09:58:13,571 [WARNING] django.request: Not Found: /
+2025-10-02 09:58:13,576 [WARNING] django.server: "GET / HTTP/1.1" 404 2303
+2025-10-02 09:58:15,717 [WARNING] django.request: Not Found: /favicon.ico
+2025-10-02 09:58:15,719 [WARNING] django.server: "GET /favicon.ico HTTP/1.1" 404 2354
+2025-10-02 09:58:25,297 [INFO] django.server: "GET /api/quiz HTTP/1.1" 301 0
+2025-10-02 09:58:26,014 [INFO] django.server: "GET /api/quiz/ HTTP/1.1" 200 36209
+2025-10-02 09:58:26,206 [INFO] django.server: "GET /static/rest_framework/css/prettify.css HTTP/1.1" 200 817
+2025-10-02 09:58:26,208 [INFO] django.server: "GET /static/rest_framework/css/bootstrap.min.css HTTP/1.1" 200 121457
+2025-10-02 09:58:26,215 [INFO] django.server: "GET /static/rest_framework/css/default.css HTTP/1.1" 200 1152
+2025-10-02 09:58:26,222 [INFO] django.server: "GET /static/rest_framework/css/bootstrap-tweaks.css HTTP/1.1" 200 3426
+2025-10-02 09:58:26,249 [INFO] django.server: "GET /static/rest_framework/js/ajax-form.js HTTP/1.1" 200 3796
+2025-10-02 09:58:26,258 [INFO] django.server: "GET /static/rest_framework/js/csrf.js HTTP/1.1" 200 1793
+2025-10-02 09:58:26,277 [INFO] django.server: "GET /static/rest_framework/js/default.js HTTP/1.1" 200 1268
+2025-10-02 09:58:26,280 [INFO] django.server: "GET /static/rest_framework/js/prettify-min.js HTTP/1.1" 200 13632
+2025-10-02 09:58:26,286 [INFO] django.server: "GET /static/rest_framework/js/bootstrap.min.js HTTP/1.1" 200 39680
+2025-10-02 09:58:26,308 [INFO] django.server: "GET /static/rest_framework/js/jquery-3.7.1.min.js HTTP/1.1" 200 87533
+2025-10-02 09:58:26,314 [INFO] django.server: "GET /static/rest_framework/js/load-ajax-form.js HTTP/1.1" 200 59
+2025-10-02 09:58:26,445 [INFO] django.server: "GET /static/rest_framework/img/grid.png HTTP/1.1" 200 1458
+2025-10-02 09:58:40,312 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\quiz\views.py changed, reloading.
+2025-10-02 09:58:40,550 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\quiz\views.py changed, reloading.
+2025-10-02 09:58:41,484 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-10-02 09:58:41,683 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-10-02 09:59:11,767 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-10-02 09:59:19,093 [INFO] quiz.views: Quiz list requested ip=127.0.0.1 count=16
+2025-10-02 09:59:19,132 [INFO] django.server: "GET /api/quiz/ HTTP/1.1" 200 36209
+2025-10-02 09:59:30,444 [INFO] quiz.views: Quiz list requested ip=127.0.0.1 count=16
+2025-10-02 09:59:30,448 [INFO] django.server: "GET /api/quiz/ HTTP/1.1" 200 36209
