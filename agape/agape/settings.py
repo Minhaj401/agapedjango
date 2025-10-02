@@ -25,7 +25,18 @@ load_dotenv(BASE_DIR / '.env')
 # See https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = os.getenv('SECRET_KEY', 'django-insecure-+*s=7za(y5af#jcs3!lm1v290zj3&(=)=*fd1hocl2(bs6r5%m')
+from django.core.management.utils import get_random_secret_key
+from django.core.exceptions import ImproperlyConfigured
+
+# Load SECRET_KEY only from environment. For development (DEBUG=True) generate
+# a temporary random key if it's missing. In production (DEBUG=False) fail fast
+# to avoid running with a known or committed key.
+SECRET_KEY = os.getenv('SECRET_KEY')
+if not SECRET_KEY:
+    if os.getenv('DEBUG', 'True') == 'True':
+        SECRET_KEY = get_random_secret_key()
+    else:
+        raise ImproperlyConfigured('The SECRET_KEY environment variable is required in production.')
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = os.getenv('DEBUG', 'True') == 'True'
