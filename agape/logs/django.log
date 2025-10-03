@@ -651,3 +651,41 @@
 2025-10-02 19:40:06,203 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
 2025-10-02 19:46:20,884 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
 2025-10-02 19:46:55,772 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-10-03 11:51:09,084 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-10-03 11:51:14,427 [INFO] django.server: code 400, message Bad request version ('À\x13À')
+2025-10-03 11:51:14,430 [ERROR] django.server: You're accessing the development server over HTTPS, but it only supports HTTP.
+2025-10-03 11:51:19,900 [INFO] django.server: code 400, message Bad HTTP/0.9 request type ('\x16\x03\x01\x00á\x01\x00\x00Ý\x03\x03·:\x07±Ù±ÀV\x02¾v6\x7fóqm\x12@ÆNîy¯T5À©\x17?\x9a\x93x')
+2025-10-03 11:51:19,902 [ERROR] django.server: You're accessing the development server over HTTPS, but it only supports HTTP.
+2025-10-03 11:51:34,070 [INFO] quiz.views: Quiz list requested ip=127.0.0.1 count=16
+2025-10-03 11:51:34,072 [INFO] django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+2025-10-03 11:51:40,691 [INFO] quiz.views: Quiz list requested ip=127.0.0.1 count=16
+2025-10-03 11:51:40,692 [INFO] django.server: "GET /api/quiz/ HTTP/1.1" 200 9951
+2025-10-03 11:52:21,441 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\quiz\serializers.py changed, reloading.
+2025-10-03 11:52:22,534 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-10-03 11:52:33,688 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\quiz\views.py changed, reloading.
+2025-10-03 11:52:34,925 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-10-03 11:55:18,283 [INFO] quiz.views: Quiz list requested ip=127.0.0.1 count=16
+2025-10-03 11:55:18,288 [INFO] django.server: "GET /api/quiz/ HTTP/1.1" 200 3935
+2025-10-03 12:03:52,810 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-10-03 12:05:00,202 [WARNING] django.request: Method Not Allowed: /api/analyze/
+2025-10-03 12:05:00,203 [WARNING] django.server: "GET /api/analyze/ HTTP/1.1" 405 40
+2025-10-03 12:05:06,122 [INFO] quiz.views: Quiz analyzed name=Alice age=28 responses_len=16 dominant=agreeableness ip=127.0.0.1
+2025-10-03 12:05:06,124 [INFO] django.server: "POST /api/analyze/ HTTP/1.1" 200 333
+2025-10-03 12:06:23,010 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\quiz\views.py changed, reloading.
+2025-10-03 12:06:24,380 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-10-03 12:06:40,351 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\quiz\views.py changed, reloading.
+2025-10-03 12:06:41,609 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-10-03 12:08:16,840 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\quiz\views.py changed, reloading.
+2025-10-03 12:08:18,149 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-10-03 12:09:41,153 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\quiz\analysis.py changed, reloading.
+2025-10-03 12:09:42,655 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-10-03 12:09:54,194 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\quiz\views.py changed, reloading.
+2025-10-03 12:09:55,788 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-10-03 12:10:59,433 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\quiz\analysis.py changed, reloading.
+2025-10-03 12:11:00,735 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-10-03 12:11:12,084 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\quiz\views.py changed, reloading.
+2025-10-03 12:11:13,361 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-10-03 12:11:39,597 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\quiz\views.py changed, reloading.
+2025-10-03 12:11:40,815 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-10-03 12:11:51,227 [INFO] quiz.views: Quiz analyzed name=Alice age=28 responses_len=16 dominant=agreeableness ip=127.0.0.1
+2025-10-03 12:11:51,230 [INFO] django.server: "POST /api/analyze/ HTTP/1.1" 200 364

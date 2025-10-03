@@ -4,18 +4,18 @@ from rest_framework.decorators import api_view
 from rest_framework import status
 import logging
 from .models import Question, QuizResult
-from .serializers import QuestionSerializer
+from .serializers import QuestionSerializer, QuestionWithoutScoresSerializer
 from .analysis import analyze_quiz_responses
 
 logger = logging.getLogger(__name__)
 
 class QuizAPIView(APIView):
     """
-    Returns all questions with their 4 options and trait scores
+    Returns all questions with their 4 options without trait scores
     """
     def get(self, request):
         questions = Question.objects.prefetch_related('options').all()
-        serializer = QuestionSerializer(questions, many=True)
+        serializer = QuestionWithoutScoresSerializer(questions, many=True)
         # Log basic request info for observability
         try:
             ip = request.META.get('REMOTE_ADDR') or request.META.get('HTTP_X_FORWARDED_FOR', '')
@@ -58,7 +58,7 @@ class AnalyzeQuizView(APIView):
                 responses=responses,
                 traits_analysis=result['traits'],
                 dominant_trait=result['dominantTrait'],
-                suggestions=result['suggestions']
+                suggestions=result['suggestions']  # Now contains suggestions for least trait
             )
             # Log the successful analysis
             try:

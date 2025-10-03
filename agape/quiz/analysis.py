@@ -34,14 +34,15 @@ def analyze_quiz_responses(questions: List[Question], responses: List[Dict]) -> 
         else:
             normalized_scores[trait_id] = 0
 
-    # Find dominant trait
+    # Find dominant and least scored traits
     dominant_trait = max(normalized_scores.items(), key=lambda x: x[1])[0]
+    least_trait = min(normalized_scores.items(), key=lambda x: x[1])[0]
 
-    # Get suggestions for dominant trait
-    trait_suggestions = TraitSuggestion.objects.get(trait_id=dominant_trait)
+    # Get suggestions for least scored trait
+    trait_suggestions = TraitSuggestion.objects.get(trait_id=least_trait)
 
     return {
         'traits': normalized_scores,
         'dominantTrait': dominant_trait,
-        'suggestions': trait_suggestions.suggestions
+        'suggestions': trait_suggestions.suggestions  # Contains suggestions for least trait
     }
