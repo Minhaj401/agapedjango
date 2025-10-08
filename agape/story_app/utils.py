@@ -6,8 +6,8 @@ import base64
 from typing import Optional
 from django.conf import settings
 from google.cloud import storage
+from google.cloud import texttospeech
 from google.oauth2 import service_account
-import pyttsx3
 from django.core.files.uploadedfile import InMemoryUploadedFile, TemporaryUploadedFile
 
 
@@ -106,36 +106,47 @@ class GoogleCloudStorageUploader:
 
 
 class TextToSpeechGenerator:
-    """Generate audio from text using local pyttsx3 library"""
+    """Generate audio from text using Google Cloud Text-to-Speech API"""
     
     def __init__(self):
-        self.engine = pyttsx3.init()
-        self._configure_engine()
+        self.client = self._get_tts_client()
+        self.voice = texttospeech.VoiceSelectionParams(
+            language_code="en-US",
+            name="en-US-Journey-F",  # Female voice
+            ssml_gender=texttospeech.SsmlVoiceGender.FEMALE,
+        )
+        self.audio_config = texttospeech.AudioConfig(
+            audio_encoding=texttospeech.AudioEncoding.MP3,
+            speaking_rate=1.0,  # Normal speed
+            pitch=0.0,  # Normal pitch
+        )
     
-    def _configure_engine(self):
-        """Configure TTS engine with preferred settings"""
-        # Set speech rate (words per minute) from settings
-        tts_rate = getattr(settings, 'TTS_VOICE_RATE', 150)
-        self.engine.setProperty('rate', tts_rate)
+    def _get_tts_client(self):
+        """Initialize Google Cloud Text-to-Speech client with proper credentials"""
+        # Use service account JSON content from environment
+        service_account_json = getattr(settings, 'GOOGLE_SERVICE_ACCOUNT_JSON', None)
+        if service_account_json:
+            try:
+                # Decode base64 if it's encoded
+                if service_account_json.startswith('ey'):
+                    service_account_json = base64.b64decode(service_account_json).decode('utf-8')
+                
+                # Parse JSON and create credentials
+                service_account_info = json.loads(service_account_json)
+                credentials = service_account.Credentials.from_service_account_info(service_account_info)
+                return texttospeech.TextToSpeechClient(credentials=credentials)
+            except Exception as e:
+                print(f"Error creating TTS client with service account: {e}")
         
-        # Set volume (0.0 to 1.0) from settings
-        tts_volume = getattr(settings, 'TTS_VOICE_VOLUME', 0.9)
-        self.engine.setProperty('volume', tts_volume)
-        
-        # Try to set a better voice if available
-        voices = self.engine.getProperty('voices')
-        if voices:
-            # Prefer female voice if available, otherwise use first voice
-            for voice in voices:
-                if 'female' in voice.name.lower() or 'zira' in voice.name.lower():
-                    self.engine.setProperty('voice', voice.id)
-                    break
-            else:
-                self.engine.setProperty('voice', voices[0].id)
+        # Fallback to default credentials
+        try:
+            return texttospeech.TextToSpeechClient()
+        except Exception as e:
+            raise ValueError(f"Unable to initialize Google TTS client: {e}")
     
     def generate_audio_from_text(self, text: str, filename: Optional[str] = None) -> str:
         """
-        Generate audio file from text and upload to GCS
+        Generate audio file from text using Google TTS and upload to GCS
         
         Args:
             text: Text to convert to speech
@@ -145,30 +156,41 @@ class TextToSpeechGenerator:
             Public URL of the uploaded audio file on GCS
         """
         if not filename:
-            filename = f"audio_{uuid.uuid4().hex}.wav"
-        elif not filename.endswith('.wav'):
-            filename += '.wav'
-        
-        # Create temporary file for audio
-        with tempfile.NamedTemporaryFile(delete=False, suffix='.wav') as temp_file:
-            temp_path = temp_file.name
+            filename = f"audio_{uuid.uuid4().hex}.mp3"
+        elif not filename.endswith('.mp3'):
+            filename = filename.rsplit('.', 1)[0] + '.mp3'
         
         try:
-            # Generate audio file
-            self.engine.save_to_file(text, temp_path)
-            self.engine.runAndWait()
+            # Set the text input to be synthesized
+            synthesis_input = texttospeech.SynthesisInput(text=text)
             
-            # Upload to Google Cloud Storage
-            uploader = GoogleCloudStorageUploader()
-            with open(temp_path, 'rb') as audio_file:
-                public_url = uploader.upload_audio_file(audio_file, filename)
+            # Perform the text-to-speech request
+            response = self.client.synthesize_speech(
+                input=synthesis_input,
+                voice=self.voice,
+                audio_config=self.audio_config
+            )
             
-            return public_url
+            # Create temporary file for audio
+            with tempfile.NamedTemporaryFile(delete=False, suffix='.mp3') as temp_file:
+                temp_file.write(response.audio_content)
+                temp_path = temp_file.name
             
-        finally:
-            # Clean up temporary file
-            if os.path.exists(temp_path):
-                os.unlink(temp_path)
+            try:
+                # Upload to Google Cloud Storage
+                uploader = GoogleCloudStorageUploader()
+                with open(temp_path, 'rb') as audio_file:
+                    public_url = uploader.upload_audio_file(audio_file, filename)
+                
+                return public_url
+                
+            finally:
+                # Clean up temporary file
+                if os.path.exists(temp_path):
+                    os.unlink(temp_path)
+                    
+        except Exception as e:
+            raise RuntimeError(f"Failed to generate audio: {e}")
     
     def generate_story_audio(self, story_summary: str, story_title: str) -> str:
         """
@@ -184,7 +206,7 @@ class TextToSpeechGenerator:
         # Create filename based on story title
         safe_title = "".join(c for c in story_title if c.isalnum() or c in (' ', '-', '_')).rstrip()
         safe_title = safe_title.replace(' ', '_').lower()
-        filename = f"{safe_title}_audio.wav"
+        filename = f"{safe_title}_audio.mp3"
         
         return self.generate_audio_from_text(story_summary, filename)
 
