@@ -55,6 +55,7 @@ INSTALLED_APPS = ['jazzmin',
     'django.contrib.staticfiles',
     'corsheaders',  # Add django-cors-headers
     'quiz',
+    'story_app',
     'rest_framework',
 ]
 
@@ -268,3 +269,20 @@ CORS_ALLOWED_METHODS = [
     'POST',
     'PUT',
 ]
+
+# Google Cloud Storage Configuration
+GCS_BUCKET_NAME = os.getenv('GCS_BUCKET_NAME', 'your-stories-bucket')
+GOOGLE_APPLICATION_CREDENTIALS = os.getenv('GOOGLE_APPLICATION_CREDENTIALS')
+GOOGLE_SERVICE_ACCOUNT_JSON = os.getenv('GOOGLE_SERVICE_ACCOUNT_JSON')
+
+# Google Cloud Storage ACL settings (for uniform bucket-level access)
+GS_DEFAULT_ACL = os.getenv('GS_DEFAULT_ACL')
+GS_BUCKET_ACL = os.getenv('GS_BUCKET_ACL')
+
+# File upload limits (10MB default)
+FILE_UPLOAD_MAX_MEMORY_SIZE = int(os.getenv('FILE_UPLOAD_MAX_MEMORY_SIZE', '10485760'))
+DATA_UPLOAD_MAX_MEMORY_SIZE = int(os.getenv('DATA_UPLOAD_MAX_MEMORY_SIZE', '10485760'))
+
+# Text-to-Speech Configuration
+TTS_VOICE_RATE = int(os.getenv('TTS_VOICE_RATE', '150'))
+TTS_VOICE_VOLUME = float(os.getenv('TTS_VOICE_VOLUME', '0.9'))

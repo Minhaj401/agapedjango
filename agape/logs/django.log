@@ -689,3 +689,68 @@
 2025-10-03 12:11:40,815 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
 2025-10-03 12:11:51,227 [INFO] quiz.views: Quiz analyzed name=Alice age=28 responses_len=16 dominant=agreeableness ip=127.0.0.1
 2025-10-03 12:11:51,230 [INFO] django.server: "POST /api/analyze/ HTTP/1.1" 200 364
+2025-10-08 00:47:49,018 [INFO] comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'C:\\Users\\Minhaj Noushad\\AppData\\Roaming\\Python\\Python313\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-10-08 00:47:49,020 [INFO] comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Users\Minhaj Noushad\AppData\Roaming\Python\Python313\site-packages\comtypes\gen'
+2025-10-08 00:48:34,162 [INFO] comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'C:\\Users\\Minhaj Noushad\\AppData\\Roaming\\Python\\Python313\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-10-08 00:48:34,163 [INFO] comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Users\Minhaj Noushad\AppData\Roaming\Python\Python313\site-packages\comtypes\gen'
+2025-10-08 00:58:12,652 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-10-08 00:58:20,130 [WARNING] django.request: Not Found: /
+2025-10-08 00:58:20,132 [WARNING] django.server: "GET / HTTP/1.1" 404 2851
+2025-10-08 00:58:22,821 [WARNING] django.request: Not Found: /favicon.ico
+2025-10-08 00:58:22,823 [WARNING] django.server: "GET /favicon.ico HTTP/1.1" 404 2902
+2025-10-08 00:58:41,000 [INFO] django.server: "GET /api/stories/ HTTP/1.1" 200 13179
+2025-10-08 00:58:52,844 [INFO] django.server: "GET /api/stories/the-enchanted-garden-test-story/ HTTP/1.1" 200 11865
+2025-10-08 01:00:00,519 [INFO] django.server: "GET /admin/ HTTP/1.1" 200 24176
+2025-10-08 01:00:00,574 [INFO] django.server: "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 304 0
+2025-10-08 01:00:04,659 [INFO] django.server: "GET /admin/story_app/story/ HTTP/1.1" 200 24332
+2025-10-08 01:00:04,702 [INFO] django.server: "GET /static/admin/js/jquery.init.js HTTP/1.1" 304 0
+2025-10-08 01:00:04,703 [INFO] django.server: "GET /static/admin/js/core.js HTTP/1.1" 304 0
+2025-10-08 01:00:04,704 [INFO] django.server: "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 304 0
+2025-10-08 01:00:04,709 [INFO] django.server: "GET /static/admin/js/actions.js HTTP/1.1" 304 0
+2025-10-08 01:00:04,709 [INFO] django.server: "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 304 0
+2025-10-08 01:00:04,712 [INFO] django.server: "GET /static/admin/js/urlify.js HTTP/1.1" 304 0
+2025-10-08 01:00:04,716 [INFO] django.server: "GET /static/admin/js/prepopulate.js HTTP/1.1" 304 0
+2025-10-08 01:00:04,853 [INFO] django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2025-10-08 01:00:20,142 [INFO] django.server: "GET /admin/story_app/story/add/ HTTP/1.1" 200 31327
+2025-10-08 01:00:20,242 [INFO] django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2025-10-08 01:03:33,580 [INFO] comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'C:\\Users\\Minhaj Noushad\\AppData\\Roaming\\Python\\Python313\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-10-08 01:03:33,582 [INFO] comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Users\Minhaj Noushad\AppData\Roaming\Python\Python313\site-packages\comtypes\gen'
+2025-10-08 01:03:40,426 [INFO] django.server: "POST /admin/story_app/story/add/ HTTP/1.1" 302 0
+2025-10-08 01:03:40,538 [INFO] django.server: "GET /admin/story_app/story/ HTTP/1.1" 200 25916
+2025-10-08 01:03:41,065 [INFO] django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2025-10-08 01:03:48,216 [INFO] django.server: "GET /admin/story_app/story/4/change/ HTTP/1.1" 200 36853
+2025-10-08 01:03:48,312 [INFO] django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2025-10-08 09:21:32,369 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-10-08 09:22:11,750 [WARNING] django.request: Not Found: /
+2025-10-08 09:22:11,751 [WARNING] django.server: "GET / HTTP/1.1" 404 2851
+2025-10-08 09:22:13,917 [WARNING] django.request: Not Found: /favicon.ico
+2025-10-08 09:22:13,918 [WARNING] django.server: "GET /favicon.ico HTTP/1.1" 404 2902
+2025-10-08 09:22:21,585 [INFO] django.server: "GET /api/stories/ HTTP/1.1" 200 16853
+2025-10-08 09:22:44,954 [INFO] django.server: "GET /api/stories/?search=the+ench HTTP/1.1" 200 13355
+2025-10-08 09:27:03,875 [INFO] django.server: "GET /admin/ HTTP/1.1" 200 25390
+2025-10-08 09:27:03,940 [INFO] django.server: "GET /static/vendor/fontawesome-free/css/all.min.css HTTP/1.1" 304 0
+2025-10-08 09:27:03,941 [INFO] django.server: "GET /static/vendor/adminlte/css/adminlte.min.css HTTP/1.1" 304 0
+2025-10-08 09:27:03,941 [INFO] django.server: "GET /static/vendor/bootswatch/flatly/bootstrap.min.css HTTP/1.1" 304 0
+2025-10-08 09:27:03,945 [INFO] django.server: "GET /static/jazzmin/css/main.css HTTP/1.1" 304 0
+2025-10-08 09:27:03,974 [INFO] django.server: "GET /static/vendor/adminlte/img/AdminLTELogo.png HTTP/1.1" 304 0
+2025-10-08 09:27:04,068 [INFO] django.server: "GET /static/vendor/adminlte/js/adminlte.min.js HTTP/1.1" 304 0
+2025-10-08 09:27:04,068 [INFO] django.server: "GET /static/vendor/bootstrap/js/bootstrap.min.js HTTP/1.1" 304 0
+2025-10-08 09:27:04,069 [INFO] django.server: "GET /static/jazzmin/js/main.js HTTP/1.1" 304 0
+2025-10-08 09:27:04,173 [INFO] django.server: "GET /static/vendor/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+2025-10-08 09:27:04,173 [INFO] django.server: "GET /static/vendor/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 304 0
+2025-10-08 09:27:07,625 [INFO] django.server: "GET /admin/story_app/story/ HTTP/1.1" 200 25325
+2025-10-08 09:27:07,662 [INFO] django.server: "GET /static/vendor/select2/css/select2.min.css HTTP/1.1" 304 0
+2025-10-08 09:27:07,691 [INFO] django.server: "GET /static/vendor/select2/js/select2.min.js HTTP/1.1" 304 0
+2025-10-08 09:27:07,694 [INFO] django.server: "GET /static/jazzmin/js/change_list.js HTTP/1.1" 304 0
+2025-10-08 09:27:07,765 [INFO] django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2025-10-08 09:27:14,576 [INFO] django.server: "POST /admin/story_app/story/ HTTP/1.1" 302 0
+2025-10-08 09:27:14,780 [INFO] django.server: "GET /admin/story_app/story/ HTTP/1.1" 200 25818
+2025-10-08 09:27:14,860 [INFO] django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2025-10-08 09:27:18,754 [INFO] django.server: "GET /api/stories/ HTTP/1.1" 200 15743
+2025-10-08 09:28:35,715 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\story_app\serializers.py changed, reloading.
+2025-10-08 09:28:37,449 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-10-08 09:32:19,943 [INFO] django.server: "GET /api/stories/the-little-squirrel-and-the-big-tree/ HTTP/1.1" 200 14469
+2025-10-08 09:34:01,460 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\story_app\serializers.py changed, reloading.
+2025-10-08 09:34:03,179 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-10-08 09:36:22,636 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\story_app\serializers.py changed, reloading.
+2025-10-08 09:36:24,136 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
