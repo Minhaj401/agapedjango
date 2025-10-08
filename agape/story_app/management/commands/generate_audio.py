@@ -35,7 +35,13 @@ class Command(BaseCommand):
                 stories = Story.objects.all()
                 self.stdout.write(f'Generating audio for all {stories.count()} stories...')
             else:
-                stories = Story.objects.filter(audiofile__isnull=True).exclude(short_summary='')
+                # Filter stories that have either text or short_summary and no audiofile
+                from django.db.models import Q
+                stories = Story.objects.filter(
+                    audiofile__isnull=True
+                ).filter(
+                    Q(text__isnull=False, text__gt='') | Q(short_summary__isnull=False, short_summary__gt='')
+                )
                 self.stdout.write(f'Generating audio for {stories.count()} stories without audio...')
             
             success_count = 0
@@ -57,9 +63,11 @@ class Command(BaseCommand):
 
     def generate_audio_for_story(self, story, force=False):
         """Generate audio for a single story"""
-        if not story.short_summary:
+        # Prefer full text over short summary for audio generation
+        source_text = story.text if story.text else story.short_summary
+        if not source_text:
             self.stdout.write(
-                self.style.WARNING(f'Skipping "{story.title}" - no summary available')
+                self.style.WARNING(f'Skipping "{story.title}" - no text or summary available')
             )
             return False
         
@@ -71,7 +79,7 @@ class Command(BaseCommand):
         
         try:
             self.stdout.write(f'Generating audio for: "{story.title}"')
-            story.audiofile = generate_audio_from_summary(story.short_summary, story.title)
+            story.audiofile = generate_audio_from_summary(source_text, story.title)
             story.save()
             self.stdout.write(
                 self.style.SUCCESS(f'✓ Audio generated for "{story.title}"')

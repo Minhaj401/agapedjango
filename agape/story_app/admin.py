@@ -108,9 +108,11 @@ class StoryAdmin(admin.ModelAdmin):
         error_count = 0
         
         for story in queryset:
-            if not story.audiofile and story.short_summary:
+            # Prefer full text over short summary for audio generation
+            source_text = story.text if story.text else story.short_summary
+            if not story.audiofile and source_text:
                 try:
-                    story.audiofile = generate_audio_from_summary(story.short_summary, story.title)
+                    story.audiofile = generate_audio_from_summary(source_text, story.title)
                     story.save()
                     success_count += 1
                 except Exception as e:
