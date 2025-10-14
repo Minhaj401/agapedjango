@@ -60,10 +60,10 @@ INSTALLED_APPS = ['jazzmin',
 ]
 
 MIDDLEWARE = [
+    'corsheaders.middleware.CorsMiddleware',  # CORS middleware - must be first
     'django.middleware.security.SecurityMiddleware',
     # WhiteNoise middleware serves static files in production without a separate web server
     'whitenoise.middleware.WhiteNoiseMiddleware',
-    'corsheaders.middleware.CorsMiddleware',  # CORS middleware - must be near the top
     'django.contrib.sessions.middleware.SessionMiddleware',
     'django.middleware.common.CommonMiddleware',
     'django.middleware.csrf.CsrfViewMiddleware',

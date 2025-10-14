@@ -16,7 +16,10 @@
 13. [Audio Generation Process](#audio-generation-process)
 14. [API Usage Examples](#api-usage-examples)
 15. [Configuration](#configuration)
-16. [Testing](#testing)
+16. [CORS Configuration](#cors-configuration)
+17. [Deployment](#deployment)
+18. [Google Cloud Text-to-Speech Integration](#google-cloud-text-to-speech-integration)
+19. [Testing](#testing)
 
 ---
 
@@ -27,14 +30,14 @@ The **Story App** is a Django application designed to manage digital stories wit
 - **Story Management**: Create, read, and manage story content
 - **File Uploads**: Handle cover images, story files (PDF/ePub), and audio files
 - **Google Cloud Storage Integration**: Automatic file upload to GCS with public URL generation
-- **Text-to-Speech**: Automatic audio generation from story text
-- **REST API**: Complete API for frontend integration
+- **Text-to-Speech**: Automatic audio generation from story text using Google Cloud TTS
+- **REST API**: Complete API for frontend integration with CORS support
 - **Admin Interface**: Rich admin interface for content management
 
 ### Key Features
 - ✅ **Featured Stories Management**: Mark stories as featured for public display
 - ✅ **Multi-format File Support**: Images (SVG, PNG, JPG), Documents (PDF, ePub, TXT), Audio (WAV, MP3)
-- ✅ **Automatic Audio Generation**: Convert story text to speech using pyttsx3
+- ✅ **Cloud-based Audio Generation**: Convert story text to speech using Google Cloud Text-to-Speech API
 - ✅ **SEO-Friendly URLs**: Automatic slug generation from story titles
 - ✅ **Search & Filtering**: Built-in search functionality for stories
 - ✅ **Pagination**: Paginated API responses for better performance
@@ -114,8 +117,8 @@ The `Story` model is the core entity that represents a digital story with multim
 | `id` | BigAutoField | Primary key | Auto | Auto-generated |
 | `title` | CharField(200) | Story title | ✅ | Used for slug generation |
 | `featured` | BooleanField | Featured status | No | Default: False |
-| `short_summary` | TextField | Brief story description | ✅ | Used for audio generation |
-| `text` | TextField | Full story content | No | Preferred for audio generation |
+| `short_summary` | TextField | Brief story description | ✅ | Fallback for audio generation |
+| `text` | TextField | Full story content | No | Primary source for audio generation |
 | `slug` | SlugField(200) | SEO-friendly URL slug | Auto | Auto-generated from title |
 | `created_at` | DateTimeField | Creation timestamp | Auto | Auto-generated |
 | `updated_at` | DateTimeField | Last update timestamp | Auto | Auto-updated |
@@ -444,19 +447,23 @@ def _configure_engine(self):
 ##### Audio Generation Methods
 
 **`generate_audio_from_text(text, filename=None)`**
-- **Purpose**: Convert text to speech and upload to GCS
+- **Purpose**: Convert text to speech using Google Cloud TTS and upload to GCS
 - **Process**:
-  1. Create temporary WAV file
-  2. Generate audio using pyttsx3 engine
-  3. Upload audio file to GCS
-  4. Clean up temporary file
-  5. Return public URL
+  1. Initialize Google Cloud TTS client
+  2. Configure voice settings (en-US-Journey-F)
+  3. Create synthesis input from text
+  4. Call Google TTS API to generate audio
+  5. Create temporary MP3 file
+  6. Upload audio file to GCS
+  7. Clean up temporary file
+  8. Return public URL
 
 **`generate_story_audio(story_summary, story_title)`**
-- **Purpose**: Generate audio specifically for stories
+- **Purpose**: Generate audio specifically for stories using full text or summary
 - **Features**:
+  - Prioritizes full story text over short summary
   - Creates SEO-friendly filename from story title
-  - Sanitizes title for safe filename generation
+  - Uses Google Cloud TTS for high-quality audio
   - Returns public URL for integration with Story model
 
 #### Convenience Functions
@@ -678,8 +685,8 @@ graph TD
 ```mermaid
 graph TD
     A[File Upload via Admin] --> B[Temporary file storage]
-    B --> C[Story.save() triggered]
-    C --> D[GoogleCloudStorageUploader.init()]
+    B --> C[Story.save triggered]
+    C --> D[GoogleCloudStorageUploader.init]
     D --> E{Authentication Method}
     E -->|File Path| F[Load service account JSON]
     E -->|Environment| G[Load from env variable]
@@ -707,15 +714,14 @@ graph TD
 graph TD
     A[Audio Generation Triggered] --> B{Audio source available?}
     B -->|No| C[Skip audio generation]
-    B -->|Yes| D[TextToSpeechGenerator.init()]
-    D --> E[Configure TTS engine]
-    E --> F{Voice preference}
-    F -->|Female available| G[Set female voice]
-    F -->|Default| H[Set first available voice]
-    G --> I[Set speech rate & volume]
-    H --> I
-    I --> J[Create temporary WAV file]
-    J --> K[Generate audio with pyttsx3]
+    B -->|Yes| D[Initialize Google Cloud TTS Client]
+    D --> E[Configure Voice Settings]
+    E --> F[Set en-US-Journey-F Female Voice]
+    F --> G[Set Audio Format to MP3]
+    G --> H[Create synthesis input from text]
+    H --> I[Call Google TTS API]
+    I --> J[Receive audio content]
+    J --> K[Create temporary MP3 file]
     K --> L[Upload audio to GCS]
     L --> M[Get public URL]
     M --> N[Delete temporary file]
@@ -935,6 +941,128 @@ gcloud iam service-accounts keys create service-account.json \
 # Make bucket publicly readable (if needed)
 gsutil iam ch allUsers:objectViewer gs://your-bucket-name
 ```
+
+#### 5. Enable Text-to-Speech API
+```bash
+# Enable Cloud Text-to-Speech API
+gcloud services enable texttospeech.googleapis.com
+```
+
+#### 6. Grant Text-to-Speech Permissions
+```bash
+# Grant TTS permissions to service account
+gcloud projects add-iam-policy-binding your-project-id \
+    --member="serviceAccount:story-app-service@your-project-id.iam.gserviceaccount.com" \
+    --role="roles/cloudtts.client"
+```
+
+---
+
+## CORS Configuration
+
+### Frontend Integration Setup
+
+The application includes CORS (Cross-Origin Resource Sharing) configuration to allow frontend applications to access the API from different origins.
+
+#### CORS Settings
+```python
+# In settings.py
+CORS_ALLOW_ALL_ORIGINS = True  # For development/public APIs
+CORS_ALLOW_CREDENTIALS = True
+CORS_ALLOW_ALL_HEADERS = True
+
+# Or for specific origins (production)
+CORS_ALLOW_ALL_ORIGINS = False
+CORS_ALLOWED_ORIGINS = [
+    "http://localhost:3000",
+    "http://127.0.0.1:3000",
+    "https://yourdomain.com",
+]
+```
+
+#### API Access
+- **Quiz API**: `/api/quiz/` - Returns questions without trait scores for public access
+- **Stories API**: `/api/stories/` - Returns story list without internal text fields
+- **Story Detail API**: `/api/stories/{slug}/` - Returns individual story with file URLs
+- **Analysis API**: `/api/analyze/` - Processes personality quiz responses
+
+---
+
+## Deployment
+
+### Render Deployment
+
+The application is configured for deployment on Render with the following setup:
+
+#### Build Command
+```bash
+pip install --upgrade pip setuptools wheel; pip install -r requirements.txt; cd agape; python manage.py collectstatic --noinput
+```
+
+#### Start Command
+```bash
+cd agape; python manage.py migrate --noinput; python manage.py create_initial_superuser || true; gunicorn agape.wsgi --workers 3 --bind 0.0.0.0:$PORT
+```
+
+#### Environment Variables
+- `SECRET_KEY`: Django secret key
+- `DEBUG`: Set to `False` for production
+- `ALLOWED_HOSTS`: Comma-separated list of allowed hosts
+- `GOOGLE_SERVICE_ACCOUNT_JSON`: Service account credentials as JSON string
+- `GCS_BUCKET_NAME`: Google Cloud Storage bucket name
+
+#### Dependencies
+```txt
+django==5.2.4
+djangorestframework==3.16.1
+django-cors-headers==4.4.0
+django-filter==25.2
+gunicorn==21.2.0
+psycopg==3.1.12
+python-dotenv==1.1.1
+whitenoise==6.11.0
+requests==2.32.4
+django-jazzmin==3.0.1
+google-cloud-storage==3.4.0
+google-cloud-core==2.4.3
+google-auth==2.40.3
+google-auth-oauthlib==0.4.6
+googleapis-common-protos==1.70.0
+google-cloud-texttospeech==2.16.3
+pillow==10.4.0
+pytest==8.3.3
+pytest-django==4.9.0
+```
+
+---
+
+## Google Cloud Text-to-Speech Integration
+
+### Cost Analysis
+- **Free Tier**: 1 million characters per month
+- **Standard Voices**: $4 per 1 million characters after free tier
+- **WaveNet Voices**: $16 per 1 million characters
+- **Average Story**: ~500 characters = ~2,000 stories free per month
+
+### Voice Configuration
+```python
+# Voice settings in utils.py
+voice = texttospeech.VoiceSelectionParams(
+    language_code="en-US",
+    name="en-US-Journey-F",  # Female neural voice
+    ssml_gender=texttospeech.SsmlVoiceGender.FEMALE,
+)
+
+# Audio configuration
+audio_config = texttospeech.AudioConfig(
+    audio_encoding=texttospeech.AudioEncoding.MP3
+)
+```
+
+### Error Handling
+- API not enabled: Returns error message with enable link
+- Quota exceeded: Graceful fallback with error logging
+- Network issues: Retry logic with exponential backoff
 
 ---
 
