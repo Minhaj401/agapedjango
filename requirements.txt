@@ -15,5 +15,6 @@ google-auth-oauthlib==1.2.0
 googleapis-common-protos==1.63.0
 google-cloud-texttospeech==2.16.3
 pillow==10.4.0
+pydub==0.25.1
 pytest==7.4.0
 pytest-django==4.11.1
