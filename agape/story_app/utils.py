@@ -4,6 +4,7 @@ import uuid
 import json
 import base64
 import logging
+import time
 from typing import Optional
 from django.conf import settings
 from google.cloud import storage
@@ -152,10 +153,10 @@ class TextToSpeechGenerator:
         logger.info("TTS client initialized, configuring voice and audio settings")
         self.voice = texttospeech.VoiceSelectionParams(
             language_code="en-US",
-            name="en-US-Journey-F",  # Female voice
+            name="en-US-Standard-F",  # Standard Female voice (faster, more reliable)
             ssml_gender=texttospeech.SsmlVoiceGender.FEMALE,
         )
-        logger.info("Voice configured: en-US-Journey-F (Female)")
+        logger.info("Voice configured: en-US-Standard-F (Female)")
         self.audio_config = texttospeech.AudioConfig(
             audio_encoding=texttospeech.AudioEncoding.MP3,
             speaking_rate=1.0,  # Normal speed
@@ -224,15 +225,30 @@ class TextToSpeechGenerator:
             logger.info("Creating synthesis input from text")
             synthesis_input = texttospeech.SynthesisInput(text=text)
             
-            # Perform the text-to-speech request
+            # Perform the text-to-speech request with retry logic
             logger.info("Calling Google Cloud TTS API...")
             logger.info(f"Voice: {self.voice.name}, Language: {self.voice.language_code}")
-            response = self.client.synthesize_speech(
-                input=synthesis_input,
-                voice=self.voice,
-                audio_config=self.audio_config
-            )
-            logger.info(f"TTS API call successful. Audio content size: {len(response.audio_content)} bytes")
+            
+            max_retries = 3
+            for attempt in range(max_retries):
+                try:
+                    logger.info(f"TTS API attempt {attempt + 1}/{max_retries}")
+                    response = self.client.synthesize_speech(
+                        input=synthesis_input,
+                        voice=self.voice,
+                        audio_config=self.audio_config,
+                        timeout=90.0
+                    )
+                    logger.info(f"TTS API call successful. Audio content size: {len(response.audio_content)} bytes")
+                    break
+                except Exception as e:
+                    if attempt < max_retries - 1:
+                        wait_time = 2 ** attempt
+                        logger.warning(f"TTS API attempt {attempt + 1} failed: {e}. Retrying in {wait_time}s...")
+                        time.sleep(wait_time)
+                    else:
+                        logger.error(f"All TTS API attempts failed: {e}")
+                        raise
             
             # Create temporary file for audio
             logger.info("Creating temporary file for audio content")
