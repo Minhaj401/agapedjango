@@ -65,6 +65,7 @@ MIDDLEWARE = [
     'whitenoise.middleware.WhiteNoiseMiddleware',
     'corsheaders.middleware.CorsMiddleware',  # CORS middleware - must be near the top
     'story_app.middleware.TimeoutMiddleware',  # Monitor request times
+    'story_app.middleware_rate_limit.RateLimitMiddleware',  # Rate limiting
     'django.contrib.sessions.middleware.SessionMiddleware',
     'django.middleware.common.CommonMiddleware',
     'django.middleware.csrf.CsrfViewMiddleware',
@@ -72,6 +73,9 @@ MIDDLEWARE = [
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 ]
+
+# Rate limiting settings
+RATE_LIMIT_DEFAULT = 60  # requests per minute
 
 ROOT_URLCONF = 'agape.urls'
 
