@@ -1,7 +1,7 @@
 import time
 from django.core.cache import cache
 from django.conf import settings
-from django.http import HttpResponseToo_Many_Requests
+from django.http import HttpResponse  # Use standard HttpResponse instead
 
 class RateLimitMiddleware:
     def __init__(self, get_response):
@@ -35,7 +35,7 @@ class RateLimitMiddleware:
         count += 1
         
         if count > self.rate_limit:
-            return HttpResponseToo_Many_Requests("Rate limit exceeded. Please try again later.")
+            return HttpResponse("Rate limit exceeded. Please try again later.", status=429)
         
         # Update cache
         timeout = int(self.per_seconds - time_passed)
