@@ -311,11 +311,3 @@ def upload_to_gcs(file, folder: str, filename: Optional[str] = None) -> str:
     return uploader.upload_file(file, folder, filename)
 
 
-def generate_audio_from_summary(summary: str, title: str) -> str:
-    """Convenience function to generate audio from story summary"""
-    logger.info(f"generate_audio_from_summary called for story: {title}")
-    logger.info(f"Summary preview: {summary[:100]}..." if len(summary) > 100 else f"Summary: {summary}")
-    tts_generator = TextToSpeechGenerator()
-    result = tts_generator.generate_story_audio(summary, title)
-    logger.info(f"Audio generation completed for: {title}")
-    return result

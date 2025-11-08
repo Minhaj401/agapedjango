@@ -53,7 +53,7 @@ class Story(models.Model):
     
     def _handle_file_uploads(self):
         """Upload files to Google Cloud Storage and update URL fields"""
-        from .utils import GoogleCloudStorageUploader, generate_audio_from_summary
+        from .utils import GoogleCloudStorageUploader, TextToSpeechGenerator
         
         try:
             uploader = GoogleCloudStorageUploader()
@@ -74,7 +74,8 @@ class Story(models.Model):
                 source_text = self.text if self.text else self.short_summary
                 if source_text and not self.audiofile:
                     try:
-                        self.audiofile = generate_audio_from_summary(source_text, self.title)
+                        tts_generator = TextToSpeechGenerator()
+                        self.audiofile = tts_generator.generate_story_audio(source_text, self.title)
                     except Exception as e:
                         print(f"Error generating audio: {e}")
                     

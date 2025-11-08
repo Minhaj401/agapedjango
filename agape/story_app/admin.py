@@ -1,7 +1,7 @@
 from django.contrib import admin
 from django.utils.html import format_html
 from .models import Story
-from .utils import generate_audio_from_summary
+from .utils import TextToSpeechGenerator
 
 
 @admin.register(Story)
@@ -112,7 +112,8 @@ class StoryAdmin(admin.ModelAdmin):
             source_text = story.text if story.text else story.short_summary
             if not story.audiofile and source_text:
                 try:
-                    story.audiofile = generate_audio_from_summary(source_text, story.title)
+                    tts_generator = TextToSpeechGenerator()
+                    story.audiofile = tts_generator.generate_story_audio(source_text, story.title)
                     story.save()
                     success_count += 1
                 except Exception as e:
