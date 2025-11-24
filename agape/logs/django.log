@@ -764,3 +764,95 @@
 2025-10-08 11:25:59,404 [INFO] django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
 2025-10-08 11:49:08,127 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\story_app\admin.py changed, reloading.
 2025-10-08 11:49:12,525 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-24 20:11:48,261 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-24 20:11:54,934 [WARNING] django.request: Not Found: /
+2025-11-24 20:11:54,936 [WARNING] django.server: "GET / HTTP/1.1" 404 2851
+2025-11-24 20:11:57,449 [WARNING] django.request: Not Found: /favicon.ico
+2025-11-24 20:11:57,450 [WARNING] django.server: "GET /favicon.ico HTTP/1.1" 404 2902
+2025-11-24 20:12:05,303 [INFO] django.server: "GET /admin/ HTTP/1.1" 302 0
+2025-11-24 20:12:05,430 [INFO] django.server: "GET /admin/login/?next=/admin/ HTTP/1.1" 200 3203
+2025-11-24 20:12:05,729 [INFO] django.server: "GET /static/vendor/fontawesome-free/css/all.min.css HTTP/1.1" 200 103009
+2025-11-24 20:12:05,729 [INFO] django.server: "GET /static/vendor/adminlte/img/AdminLTELogo.png HTTP/1.1" 200 2637
+2025-11-24 20:12:05,765 [INFO] django.server: "GET /static/jazzmin/css/main.css HTTP/1.1" 200 16969
+2025-11-24 20:12:05,768 [INFO] django.server: "GET /static/vendor/bootswatch/flatly/bootstrap.min.css HTTP/1.1" 200 164819
+2025-11-24 20:12:05,775 [INFO] django.server: "GET /static/vendor/adminlte/css/adminlte.min.css HTTP/1.1" 200 1382975
+2025-11-24 20:12:05,866 [INFO] django.server: "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 200 285314
+2025-11-24 20:12:05,884 [INFO] django.server: "GET /static/vendor/adminlte/js/adminlte.min.js HTTP/1.1" 200 44244
+2025-11-24 20:12:05,901 [INFO] django.server: "GET /static/vendor/bootstrap/js/bootstrap.min.js HTTP/1.1" 200 62440
+2025-11-24 20:12:06,213 [INFO] django.server: "GET /static/vendor/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 156400
+2025-11-24 20:12:08,979 [INFO] django.server: "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+2025-11-24 20:12:09,264 [INFO] django.server: "GET /admin/ HTTP/1.1" 200 26876
+2025-11-24 20:12:09,368 [INFO] django.server: "GET /static/jazzmin/js/main.js HTTP/1.1" 200 2391
+2025-11-24 20:12:09,441 [INFO] django.server: "GET /static/vendor/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 25392
+2025-11-24 20:12:12,372 [INFO] django.server: "GET /admin/story_app/story/add/ HTTP/1.1" 200 31327
+2025-11-24 20:12:12,421 [INFO] django.server: "GET /static/vendor/select2/css/select2.min.css HTTP/1.1" 200 16264
+2025-11-24 20:12:12,443 [INFO] django.server: "GET /static/admin/js/jquery.init.js HTTP/1.1" 200 347
+2025-11-24 20:12:12,459 [INFO] django.server: "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 200 9777
+2025-11-24 20:12:12,460 [INFO] django.server: "GET /static/admin/js/core.js HTTP/1.1" 200 6208
+2025-11-24 20:12:12,470 [INFO] django.server: "GET /static/admin/js/actions.js HTTP/1.1" 200 8076
+2025-11-24 20:12:12,492 [INFO] django.server: "GET /static/admin/js/prepopulate.js HTTP/1.1" 200 1531
+2025-11-24 20:12:12,492 [INFO] django.server: "GET /static/admin/js/urlify.js HTTP/1.1" 200 7887
+2025-11-24 20:12:12,509 [INFO] django.server: "GET /static/admin/js/prepopulate_init.js HTTP/1.1" 200 586
+2025-11-24 20:12:12,512 [INFO] django.server: "GET /static/admin/js/change_form.js HTTP/1.1" 200 606
+2025-11-24 20:12:12,555 [INFO] django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2025-11-24 20:12:12,633 [INFO] django.server: "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 200 325171
+2025-11-24 20:12:12,753 [INFO] django.server: "GET /static/jazzmin/js/change_form.js HTTP/1.1" 200 6052
+2025-11-24 20:12:12,779 [INFO] django.server: "GET /static/vendor/select2/js/select2.min.js HTTP/1.1" 200 73170
+2025-11-24 20:12:57,484 [INFO] story_app.utils: Initializing GoogleCloudStorageUploader
+2025-11-24 20:12:57,484 [INFO] story_app.utils: GCS Bucket name: agapemin
+2025-11-24 20:12:57,485 [INFO] story_app.utils: Attempting to initialize Google Cloud Storage client
+2025-11-24 20:12:57,485 [INFO] story_app.utils: Using service account JSON from environment variable
+2025-11-24 20:12:57,485 [INFO] story_app.utils: Service account project: agape-474304
+2025-11-24 20:12:57,485 [INFO] story_app.utils: Service account email: min-528@agape-474304.iam.gserviceaccount.com
+2025-11-24 20:12:57,564 [INFO] story_app.utils: Storage client created successfully with service account credentials
+2025-11-24 20:12:57,565 [INFO] story_app.utils: GoogleCloudStorageUploader initialized successfully
+2025-11-24 20:12:57,565 [INFO] story_app.utils: Starting file upload to folder: covers
+2025-11-24 20:12:57,565 [INFO] story_app.utils: Generated filename: 4243ec71-7478-4aab-a26e-d09c281ff4d4.jpg
+2025-11-24 20:12:57,565 [INFO] story_app.utils: Full blob path: covers/4243ec71-7478-4aab-a26e-d09c281ff4d4.jpg
+2025-11-24 20:12:57,566 [INFO] story_app.utils: Uploading file-like object (type: ImageFieldFile)
+2025-11-24 20:12:59,132 [INFO] story_app.utils: File uploaded successfully to: covers/4243ec71-7478-4aab-a26e-d09c281ff4d4.jpg
+2025-11-24 20:12:59,260 [WARNING] story_app.utils: Could not set legacy ACL (uniform bucket-level access may be enabled): 400 GET https://storage.googleapis.com/storage/v1/b/agapemin/o/covers%2F4243ec71-7478-4aab-a26e-d09c281ff4d4.jpg/acl?prettyPrint=false: Cannot get legacy ACL for an object when uniform bucket-level access is enabled. Read more at https://cloud.google.com/storage/docs/uniform-bucket-level-access
+2025-11-24 20:12:59,261 [INFO] story_app.utils: File available at: https://storage.googleapis.com/agapemin/covers/4243ec71-7478-4aab-a26e-d09c281ff4d4.jpg
+2025-11-24 20:12:59,261 [INFO] story_app.utils: Starting file upload to folder: files
+2025-11-24 20:12:59,262 [INFO] story_app.utils: Generated filename: 1eb4d009-8669-4314-8a7f-6d8433a39367.pdf
+2025-11-24 20:12:59,262 [INFO] story_app.utils: Full blob path: files/1eb4d009-8669-4314-8a7f-6d8433a39367.pdf
+2025-11-24 20:12:59,262 [INFO] story_app.utils: Uploading file-like object (type: FieldFile)
+2025-11-24 20:13:12,176 [INFO] story_app.utils: File uploaded successfully to: files/1eb4d009-8669-4314-8a7f-6d8433a39367.pdf
+2025-11-24 20:13:12,299 [WARNING] story_app.utils: Could not set legacy ACL (uniform bucket-level access may be enabled): 400 GET https://storage.googleapis.com/storage/v1/b/agapemin/o/files%2F1eb4d009-8669-4314-8a7f-6d8433a39367.pdf/acl?prettyPrint=false: Cannot get legacy ACL for an object when uniform bucket-level access is enabled. Read more at https://cloud.google.com/storage/docs/uniform-bucket-level-access
+2025-11-24 20:13:12,300 [INFO] story_app.utils: File available at: https://storage.googleapis.com/agapemin/files/1eb4d009-8669-4314-8a7f-6d8433a39367.pdf
+2025-11-24 20:13:12,301 [INFO] story_app.utils: Initializing TextToSpeechGenerator
+2025-11-24 20:13:12,301 [INFO] story_app.utils: Attempting to initialize Google Cloud Text-to-Speech client
+2025-11-24 20:13:12,301 [INFO] story_app.utils: Using service account JSON from environment variable for TTS
+2025-11-24 20:13:12,302 [INFO] story_app.utils: TTS Service account project: agape-474304
+2025-11-24 20:13:12,302 [INFO] story_app.utils: TTS Service account email: min-528@agape-474304.iam.gserviceaccount.com
+2025-11-24 20:13:12,373 [INFO] story_app.utils: TTS client created successfully with service account credentials
+2025-11-24 20:13:12,492 [INFO] story_app.utils: TTS client initialized, configuring voice and audio settings
+2025-11-24 20:13:12,494 [INFO] story_app.utils: Voice configured: en-US-Standard-F (Female)
+2025-11-24 20:13:12,494 [INFO] story_app.utils: Audio config set: MP3 format, normal speed and pitch
+2025-11-24 20:13:12,495 [INFO] story_app.utils: TextToSpeechGenerator initialized successfully
+2025-11-24 20:13:12,495 [INFO] story_app.utils: Generating audio for story: ff
+2025-11-24 20:13:12,495 [INFO] story_app.utils: Summary length: 7441 characters
+2025-11-24 20:13:12,495 [INFO] story_app.utils: Generated safe filename: ff_audio.mp3
+2025-11-24 20:13:12,496 [INFO] story_app.utils: Starting audio generation. Text length: 7441 characters
+2025-11-24 20:13:12,496 [WARNING] story_app.utils: Text too long (7441 chars), truncating to 5000 chars
+2025-11-24 20:13:12,496 [INFO] story_app.utils: Calling Google Cloud TTS API...
+2025-11-24 20:13:12,497 [INFO] story_app.utils: Voice: en-US-Standard-F, Language: en-US
+2025-11-24 20:13:12,498 [INFO] story_app.utils: TTS API attempt 1/3
+2025-11-24 20:13:13,159 [WARNING] story_app.utils: TTS attempt 1 failed: 400 Either `input.text` or `input.ssml` is longer than the limit of 5000 bytes. This limit is different from quotas. To fix, reduce the byte length of the characters in this request, or consider using the Long Audio API: https://cloud.google.com/text-to-speech/docs/create-audio-text-long-audio-synthesis.
+2025-11-24 20:13:13,159 [INFO] story_app.utils: Retrying in 1s...
+2025-11-24 20:13:14,160 [INFO] story_app.utils: TTS API attempt 2/3
+2025-11-24 20:13:14,417 [WARNING] story_app.utils: TTS attempt 2 failed: 400 Either `input.text` or `input.ssml` is longer than the limit of 5000 bytes. This limit is different from quotas. To fix, reduce the byte length of the characters in this request, or consider using the Long Audio API: https://cloud.google.com/text-to-speech/docs/create-audio-text-long-audio-synthesis.
+2025-11-24 20:13:14,418 [INFO] story_app.utils: Retrying in 2s...
+2025-11-24 20:13:16,419 [INFO] story_app.utils: TTS API attempt 3/3
+2025-11-24 20:13:16,606 [WARNING] story_app.utils: TTS attempt 3 failed: 400 Either `input.text` or `input.ssml` is longer than the limit of 5000 bytes. This limit is different from quotas. To fix, reduce the byte length of the characters in this request, or consider using the Long Audio API: https://cloud.google.com/text-to-speech/docs/create-audio-text-long-audio-synthesis.
+2025-11-24 20:13:16,606 [ERROR] story_app.utils: All TTS attempts failed: 400 Either `input.text` or `input.ssml` is longer than the limit of 5000 bytes. This limit is different from quotas. To fix, reduce the byte length of the characters in this request, or consider using the Long Audio API: https://cloud.google.com/text-to-speech/docs/create-audio-text-long-audio-synthesis.
+2025-11-24 20:13:16,607 [WARNING] story_app.utils: Story audio generation failed for: ff
+2025-11-24 20:13:16,728 [WARNING] story_app.middleware: Slow request: POST /admin/story_app/story/add/ took 19.80 seconds
+2025-11-24 20:13:16,729 [INFO] django.server: "POST /admin/story_app/story/add/ HTTP/1.1" 302 0
+2025-11-24 20:13:17,020 [INFO] django.server: "GET /admin/story_app/story/ HTTP/1.1" 200 26757
+2025-11-24 20:13:17,085 [INFO] django.server: "GET /static/admin/img/icon-no.svg HTTP/1.1" 200 560
+2025-11-24 20:13:17,088 [INFO] django.server: "GET /static/admin/img/icon-yes.svg HTTP/1.1" 200 436
+2025-11-24 20:13:17,153 [INFO] django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2025-11-24 20:13:17,189 [INFO] django.server: "GET /static/jazzmin/js/change_list.js HTTP/1.1" 200 2252
+2025-11-24 20:14:17,020 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\story_app\utils.py changed, reloading.
+2025-11-24 20:14:20,949 [INFO] django.utils.autoreload: Watching for file changes with StatReloader

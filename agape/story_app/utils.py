@@ -1,5 +1,4 @@
 import os
-import tempfile
 import uuid
 import json
 import base64
@@ -200,35 +199,45 @@ class TextToSpeechGenerator:
             logger.error(f"Failed to initialize Google TTS client: {e}", exc_info=True)
             raise ValueError(f"Unable to initialize Google TTS client: {e}")
     
-    def generate_audio_from_text(self, text: str, filename: Optional[str] = None) -> str:
+    def generate_audio_from_text(self, text: str, filename: Optional[str] = None) -> Optional[str]:
         """
-        Generate audio file from text using Google TTS and upload to GCS
-        
-        Args:
-            text: Text to convert to speech
-            filename: Optional filename for the audio file
-            
-        Returns:
-            Public URL of the uploaded audio file on GCS
+        Generate audio file from text using Google TTS and upload directly to GCS
+        Safe version that won't crash production
         """
         logger.info(f"Starting audio generation. Text length: {len(text)} characters")
         
+        # Input validation
+        if not text or not text.strip():
+            logger.warning("Empty text provided, skipping audio generation")
+            return None
+        
+        # Google TTS has a 5000 BYTE limit (not character limit)
+        text_bytes = text.encode('utf-8')
+        if len(text_bytes) > 4900:  # Use 4900 to leave room for "..."
+            logger.warning(f"Text too long ({len(text_bytes)} bytes), truncating to fit 4900 byte limit")
+            # Truncate by bytes, not characters
+            truncated_bytes = text_bytes[:4900]
+            # Decode back to string, handling partial characters
+            try:
+                text = truncated_bytes.decode('utf-8') + "..."
+            except UnicodeDecodeError:
+                # If we cut in the middle of a multi-byte character, trim more
+                text = truncated_bytes[:-3].decode('utf-8', errors='ignore') + "..."
+            logger.info(f"Truncated text is now {len(text.encode('utf-8'))} bytes")
+        
         if not filename:
             filename = f"audio_{uuid.uuid4().hex}.mp3"
-            logger.info(f"Generated audio filename: {filename}")
+            logger.info(f"Generated filename: {filename}")
         elif not filename.endswith('.mp3'):
             filename = filename.rsplit('.', 1)[0] + '.mp3'
-            logger.info(f"Adjusted filename to MP3: {filename}")
         
         try:
-            # Set the text input to be synthesized
-            logger.info("Creating synthesis input from text")
+            # TTS Generation with retries
             synthesis_input = texttospeech.SynthesisInput(text=text)
-            
-            # Perform the text-to-speech request with retry logic
             logger.info("Calling Google Cloud TTS API...")
             logger.info(f"Voice: {self.voice.name}, Language: {self.voice.language_code}")
             
+            response = None
             max_retries = 3
             for attempt in range(max_retries):
                 try:
@@ -239,46 +248,65 @@ class TextToSpeechGenerator:
                         audio_config=self.audio_config,
                         timeout=90.0
                     )
-                    logger.info(f"TTS API call successful. Audio content size: {len(response.audio_content)} bytes")
+                    logger.info(f"TTS successful. Audio size: {len(response.audio_content)} bytes")
                     break
                 except Exception as e:
+                    logger.warning(f"TTS attempt {attempt + 1} failed: {e}")
                     if attempt < max_retries - 1:
                         wait_time = 2 ** attempt
-                        logger.warning(f"TTS API attempt {attempt + 1} failed: {e}. Retrying in {wait_time}s...")
+                        logger.info(f"Retrying in {wait_time}s...")
                         time.sleep(wait_time)
                     else:
-                        logger.error(f"All TTS API attempts failed: {e}")
-                        raise
+                        logger.error(f"All TTS attempts failed: {e}")
+                        return None  # Safe return instead of crash
             
-            # Create temporary file for audio
-            logger.info("Creating temporary file for audio content")
-            with tempfile.NamedTemporaryFile(delete=False, suffix='.mp3') as temp_file:
-                temp_file.write(response.audio_content)
-                temp_path = temp_file.name
-            logger.info(f"Temporary audio file created: {temp_path}")
+            if not response or not response.audio_content:
+                logger.error("No audio content received from TTS")
+                return None
             
+            # Direct GCS Upload (replaces temp file logic)
             try:
-                # Upload to Google Cloud Storage
-                logger.info("Uploading audio file to Google Cloud Storage")
+                logger.info("Uploading audio directly to GCS")
                 uploader = GoogleCloudStorageUploader()
-                with open(temp_path, 'rb') as audio_file:
-                    public_url = uploader.upload_audio_file(audio_file, filename)
                 
-                logger.info(f"Audio file uploaded successfully: {public_url}")
+                # Check if bucket is accessible
+                try:
+                    bucket_test = uploader.bucket.exists()
+                    if not bucket_test:
+                        logger.error(f"GCS bucket '{uploader.bucket_name}' not accessible")
+                        return None
+                except Exception as bucket_error:
+                    logger.error(f"Cannot access GCS bucket: {bucket_error}")
+                    return None
+                
+                # Create blob and upload directly
+                blob = uploader.bucket.blob(f"audio/{filename}")
+                blob.upload_from_string(
+                    response.audio_content,
+                    content_type='audio/mpeg',
+                    timeout=120  # 2 minute timeout
+                )
+                
+                # Make public (optional, don't fail if it doesn't work)
+                try:
+                    blob.make_public()
+                    logger.info(f"Audio made public: audio/{filename}")
+                except Exception as acl_error:
+                    logger.warning(f"Could not make audio public (bucket may use uniform access): {acl_error}")
+                
+                public_url = blob.public_url
+                logger.info(f"Audio uploaded successfully: {public_url}")
                 return public_url
                 
-            finally:
-                # Clean up temporary file
-                if os.path.exists(temp_path):
-                    logger.info(f"Cleaning up temporary file: {temp_path}")
-                    os.unlink(temp_path)
-                    logger.info("Temporary file deleted")
-                    
+            except Exception as upload_error:
+                logger.error(f"Failed to upload audio to GCS: {upload_error}")
+                return None  # Safe return instead of crash
+                        
         except Exception as e:
-            logger.error(f"Failed to generate audio: {e}", exc_info=True)
-            raise RuntimeError(f"Failed to generate audio: {e}")
+            logger.error(f"Unexpected error in audio generation: {e}", exc_info=True)
+            return None  # Safe return instead of crash
     
-    def generate_story_audio(self, story_summary: str, story_title: str) -> str:
+    def generate_story_audio(self, story_summary: str, story_title: str) -> Optional[str]:
         """
         Generate audio for a story's summary
         
@@ -287,20 +315,43 @@ class TextToSpeechGenerator:
             story_title: The story title (used for filename)
             
         Returns:
-            Public URL of the uploaded audio file
+            Public URL of the uploaded audio file, or None if generation fails
         """
         logger.info(f"Generating audio for story: {story_title}")
         logger.info(f"Summary length: {len(story_summary)} characters")
         
-        # Create filename based on story title
-        safe_title = "".join(c for c in story_title if c.isalnum() or c in (' ', '-', '_')).rstrip()
-        safe_title = safe_title.replace(' ', '_').lower()
-        filename = f"{safe_title}_audio.mp3"
-        logger.info(f"Generated safe filename: {filename}")
+        # Validate inputs
+        if not story_summary or not story_summary.strip():
+            logger.warning(f"Empty summary for story '{story_title}', skipping audio generation")
+            return None
         
-        result = self.generate_audio_from_text(story_summary, filename)
-        logger.info(f"Story audio generation complete for: {story_title}")
-        return result
+        if not story_title or not story_title.strip():
+            logger.warning("Empty story title, using default filename")
+            story_title = "untitled_story"
+        
+        try:
+            # Create filename based on story title
+            safe_title = "".join(c for c in story_title if c.isalnum() or c in (' ', '-', '_')).rstrip()
+            safe_title = safe_title.replace(' ', '_').lower()
+            
+            if not safe_title:  # If title becomes empty after cleaning
+                safe_title = "story"
+            
+            filename = f"{safe_title}_audio.mp3"
+            logger.info(f"Generated safe filename: {filename}")
+            
+            result = self.generate_audio_from_text(story_summary, filename)
+            
+            if result:
+                logger.info(f"Story audio generation complete for: {story_title}")
+            else:
+                logger.warning(f"Story audio generation failed for: {story_title}")
+            
+            return result
+            
+        except Exception as e:
+            logger.error(f"Unexpected error generating story audio for '{story_title}': {e}", exc_info=True)
+            return None  # Never crash, always return None on error
 
 
 # Utility functions for easy access
