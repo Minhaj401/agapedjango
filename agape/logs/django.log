@@ -856,3 +856,276 @@
 2025-11-24 20:13:17,189 [INFO] django.server: "GET /static/jazzmin/js/change_list.js HTTP/1.1" 200 2252
 2025-11-24 20:14:17,020 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\story_app\utils.py changed, reloading.
 2025-11-24 20:14:20,949 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-24 20:15:18,779 [INFO] django.server: "GET /admin/story_app/story/5/change/ HTTP/1.1" 200 41240
+2025-11-24 20:15:18,916 [INFO] django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2025-11-24 20:15:29,299 [INFO] story_app.utils: Initializing GoogleCloudStorageUploader
+2025-11-24 20:15:29,300 [INFO] story_app.utils: GCS Bucket name: agapemin
+2025-11-24 20:15:29,300 [INFO] story_app.utils: Attempting to initialize Google Cloud Storage client
+2025-11-24 20:15:29,301 [INFO] story_app.utils: Using service account JSON from environment variable
+2025-11-24 20:15:29,301 [INFO] story_app.utils: Service account project: agape-474304
+2025-11-24 20:15:29,301 [INFO] story_app.utils: Service account email: min-528@agape-474304.iam.gserviceaccount.com
+2025-11-24 20:15:29,382 [INFO] story_app.utils: Storage client created successfully with service account credentials
+2025-11-24 20:15:29,383 [INFO] story_app.utils: GoogleCloudStorageUploader initialized successfully
+2025-11-24 20:15:29,383 [INFO] story_app.utils: Starting file upload to folder: covers
+2025-11-24 20:15:29,384 [INFO] story_app.utils: Generated filename: b691ccc8-db84-43d7-a976-87a90e894654.jpg
+2025-11-24 20:15:29,384 [INFO] story_app.utils: Full blob path: covers/b691ccc8-db84-43d7-a976-87a90e894654.jpg
+2025-11-24 20:15:29,384 [INFO] story_app.utils: Uploading file-like object (type: ImageFieldFile)
+2025-11-24 20:15:29,397 [ERROR] story_app.utils: Failed to upload file to covers/b691ccc8-db84-43d7-a976-87a90e894654.jpg: [Errno 2] No such file or directory: 'C:\\Users\\Minhaj Noushad\\Desktop\\agapeoff\\agape\\temp\\sparky.jpg'
+Traceback (most recent call last):
+  File "C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\story_app\utils.py", line 113, in upload_file
+    blob.upload_from_file(file)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Minhaj Noushad\AppData\Roaming\Python\Python313\site-packages\google\cloud\storage\blob.py", line 2864, in upload_from_file
+    self._prep_and_do_upload(
+    ~~~~~~~~~~~~~~~~~~~~~~~~^
+        file_obj,
+        ^^^^^^^^^
+    ...<11 lines>...
+        retry=retry,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Minhaj Noushad\AppData\Roaming\Python\Python313\site-packages\google\cloud\storage\blob.py", line 2718, in _prep_and_do_upload
+    created_json = self._do_upload(
+        client,
+    ...<11 lines>...
+        command=command,
+    )
+  File "C:\Users\Minhaj Noushad\AppData\Roaming\Python\Python313\site-packages\google\cloud\storage\blob.py", line 2563, in _do_upload
+    response = self._do_resumable_upload(
+        client,
+    ...<11 lines>...
+        command=command,
+    )
+  File "C:\Users\Minhaj Noushad\AppData\Roaming\Python\Python313\site-packages\google\cloud\storage\blob.py", line 2384, in _do_resumable_upload
+    upload, transport = self._initiate_resumable_upload(
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        client,
+        ^^^^^^^
+    ...<11 lines>...
+        command=command,
+        ^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Minhaj Noushad\AppData\Roaming\Python\Python313\site-packages\google\cloud\storage\blob.py", line 2268, in _initiate_resumable_upload
+    upload.initiate(
+    ~~~~~~~~~~~~~~~^
+        transport,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        timeout=timeout,
+        ^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Minhaj Noushad\AppData\Roaming\Python\Python313\site-packages\google\cloud\storage\_media\requests\upload.py", line 418, in initiate
+    method, url, payload, headers = self._prepare_initiate_request(
+                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        stream,
+        ^^^^^^^
+    ...<3 lines>...
+        stream_final=stream_final,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Minhaj Noushad\AppData\Roaming\Python\Python313\site-packages\google\cloud\storage\_media\_upload.py", line 525, in _prepare_initiate_request
+    if stream.tell() != 0:
+       ^^^^^^^^^^^
+  File "C:\Users\Minhaj Noushad\AppData\Roaming\Python\Python313\site-packages\django\core\files\utils.py", line 46, in <lambda>
+    tell = property(lambda self: self.file.tell)
+                                 ^^^^^^^^^
+  File "C:\Users\Minhaj Noushad\AppData\Roaming\Python\Python313\site-packages\django\db\models\fields\files.py", line 51, in _get_file
+    self._file = self.storage.open(self.name, "rb")
+                 ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Minhaj Noushad\AppData\Roaming\Python\Python313\site-packages\django\core\files\storage\base.py", line 22, in open
+    return self._open(name, mode)
+           ~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\Minhaj Noushad\AppData\Roaming\Python\Python313\site-packages\django\core\files\storage\filesystem.py", line 81, in _open
+    return File(open(self.path(name), mode))
+                ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\Minhaj Noushad\\Desktop\\agapeoff\\agape\\temp\\sparky.jpg'
+2025-11-24 20:15:29,748 [INFO] django.server: "POST /admin/story_app/story/5/change/ HTTP/1.1" 302 0
+2025-11-24 20:15:29,863 [INFO] django.server: "GET /admin/story_app/story/ HTTP/1.1" 200 26759
+2025-11-24 20:15:30,055 [INFO] django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2025-11-24 20:15:42,023 [INFO] story_app.utils: Initializing TextToSpeechGenerator
+2025-11-24 20:15:42,023 [INFO] story_app.utils: Attempting to initialize Google Cloud Text-to-Speech client
+2025-11-24 20:15:42,023 [INFO] story_app.utils: Using service account JSON from environment variable for TTS
+2025-11-24 20:15:42,024 [INFO] story_app.utils: TTS Service account project: agape-474304
+2025-11-24 20:15:42,024 [INFO] story_app.utils: TTS Service account email: min-528@agape-474304.iam.gserviceaccount.com
+2025-11-24 20:15:42,086 [INFO] story_app.utils: TTS client created successfully with service account credentials
+2025-11-24 20:15:42,136 [INFO] story_app.utils: TTS client initialized, configuring voice and audio settings
+2025-11-24 20:15:42,136 [INFO] story_app.utils: Voice configured: en-US-Standard-F (Female)
+2025-11-24 20:15:42,136 [INFO] story_app.utils: Audio config set: MP3 format, normal speed and pitch
+2025-11-24 20:15:42,136 [INFO] story_app.utils: TextToSpeechGenerator initialized successfully
+2025-11-24 20:15:42,136 [INFO] story_app.utils: Generating audio for story: ff
+2025-11-24 20:15:42,137 [INFO] story_app.utils: Summary length: 1116 characters
+2025-11-24 20:15:42,137 [INFO] story_app.utils: Generated safe filename: ff_audio.mp3
+2025-11-24 20:15:42,137 [INFO] story_app.utils: Starting audio generation. Text length: 1116 characters
+2025-11-24 20:15:42,137 [INFO] story_app.utils: Calling Google Cloud TTS API...
+2025-11-24 20:15:42,137 [INFO] story_app.utils: Voice: en-US-Standard-F, Language: en-US
+2025-11-24 20:15:42,137 [INFO] story_app.utils: TTS API attempt 1/3
+2025-11-24 20:15:45,403 [INFO] story_app.utils: TTS successful. Audio size: 550464 bytes
+2025-11-24 20:15:45,404 [INFO] story_app.utils: Uploading audio directly to GCS
+2025-11-24 20:15:45,404 [INFO] story_app.utils: Initializing GoogleCloudStorageUploader
+2025-11-24 20:15:45,404 [INFO] story_app.utils: GCS Bucket name: agapemin
+2025-11-24 20:15:45,405 [INFO] story_app.utils: Attempting to initialize Google Cloud Storage client
+2025-11-24 20:15:45,405 [INFO] story_app.utils: Using service account JSON from environment variable
+2025-11-24 20:15:45,405 [INFO] story_app.utils: Service account project: agape-474304
+2025-11-24 20:15:45,406 [INFO] story_app.utils: Service account email: min-528@agape-474304.iam.gserviceaccount.com
+2025-11-24 20:15:45,456 [INFO] story_app.utils: Storage client created successfully with service account credentials
+2025-11-24 20:15:45,457 [INFO] story_app.utils: GoogleCloudStorageUploader initialized successfully
+2025-11-24 20:15:47,299 [WARNING] story_app.utils: Could not make audio public (bucket may use uniform access): 400 GET https://storage.googleapis.com/storage/v1/b/agapemin/o/audio%2Fff_audio.mp3/acl?prettyPrint=false: Cannot get legacy ACL for an object when uniform bucket-level access is enabled. Read more at https://cloud.google.com/storage/docs/uniform-bucket-level-access
+2025-11-24 20:15:47,299 [INFO] story_app.utils: Audio uploaded successfully: https://storage.googleapis.com/agapemin/audio/ff_audio.mp3
+2025-11-24 20:15:47,299 [INFO] story_app.utils: Story audio generation complete for: ff
+2025-11-24 20:15:47,300 [INFO] story_app.utils: Initializing GoogleCloudStorageUploader
+2025-11-24 20:15:47,300 [INFO] story_app.utils: GCS Bucket name: agapemin
+2025-11-24 20:15:47,300 [INFO] story_app.utils: Attempting to initialize Google Cloud Storage client
+2025-11-24 20:15:47,300 [INFO] story_app.utils: Using service account JSON from environment variable
+2025-11-24 20:15:47,301 [INFO] story_app.utils: Service account project: agape-474304
+2025-11-24 20:15:47,301 [INFO] story_app.utils: Service account email: min-528@agape-474304.iam.gserviceaccount.com
+2025-11-24 20:15:47,353 [INFO] story_app.utils: Storage client created successfully with service account credentials
+2025-11-24 20:15:47,354 [INFO] story_app.utils: GoogleCloudStorageUploader initialized successfully
+2025-11-24 20:15:47,354 [INFO] story_app.utils: Starting file upload to folder: covers
+2025-11-24 20:15:47,355 [INFO] story_app.utils: Generated filename: 12444679-5b95-4505-b5c5-684cb92375e8.jpg
+2025-11-24 20:15:47,355 [INFO] story_app.utils: Full blob path: covers/12444679-5b95-4505-b5c5-684cb92375e8.jpg
+2025-11-24 20:15:47,355 [INFO] story_app.utils: Uploading file-like object (type: ImageFieldFile)
+2025-11-24 20:15:47,356 [ERROR] story_app.utils: Failed to upload file to covers/12444679-5b95-4505-b5c5-684cb92375e8.jpg: [Errno 2] No such file or directory: 'C:\\Users\\Minhaj Noushad\\Desktop\\agapeoff\\agape\\temp\\sparky.jpg'
+Traceback (most recent call last):
+  File "C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\story_app\utils.py", line 113, in upload_file
+    blob.upload_from_file(file)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Minhaj Noushad\AppData\Roaming\Python\Python313\site-packages\google\cloud\storage\blob.py", line 2864, in upload_from_file
+    self._prep_and_do_upload(
+    ~~~~~~~~~~~~~~~~~~~~~~~~^
+        file_obj,
+        ^^^^^^^^^
+    ...<11 lines>...
+        retry=retry,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Minhaj Noushad\AppData\Roaming\Python\Python313\site-packages\google\cloud\storage\blob.py", line 2718, in _prep_and_do_upload
+    created_json = self._do_upload(
+        client,
+    ...<11 lines>...
+        command=command,
+    )
+  File "C:\Users\Minhaj Noushad\AppData\Roaming\Python\Python313\site-packages\google\cloud\storage\blob.py", line 2563, in _do_upload
+    response = self._do_resumable_upload(
+        client,
+    ...<11 lines>...
+        command=command,
+    )
+  File "C:\Users\Minhaj Noushad\AppData\Roaming\Python\Python313\site-packages\google\cloud\storage\blob.py", line 2384, in _do_resumable_upload
+    upload, transport = self._initiate_resumable_upload(
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        client,
+        ^^^^^^^
+    ...<11 lines>...
+        command=command,
+        ^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Minhaj Noushad\AppData\Roaming\Python\Python313\site-packages\google\cloud\storage\blob.py", line 2268, in _initiate_resumable_upload
+    upload.initiate(
+    ~~~~~~~~~~~~~~~^
+        transport,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        timeout=timeout,
+        ^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Minhaj Noushad\AppData\Roaming\Python\Python313\site-packages\google\cloud\storage\_media\requests\upload.py", line 418, in initiate
+    method, url, payload, headers = self._prepare_initiate_request(
+                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        stream,
+        ^^^^^^^
+    ...<3 lines>...
+        stream_final=stream_final,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Minhaj Noushad\AppData\Roaming\Python\Python313\site-packages\google\cloud\storage\_media\_upload.py", line 525, in _prepare_initiate_request
+    if stream.tell() != 0:
+       ^^^^^^^^^^^
+  File "C:\Users\Minhaj Noushad\AppData\Roaming\Python\Python313\site-packages\django\core\files\utils.py", line 46, in <lambda>
+    tell = property(lambda self: self.file.tell)
+                                 ^^^^^^^^^
+  File "C:\Users\Minhaj Noushad\AppData\Roaming\Python\Python313\site-packages\django\db\models\fields\files.py", line 51, in _get_file
+    self._file = self.storage.open(self.name, "rb")
+                 ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Minhaj Noushad\AppData\Roaming\Python\Python313\site-packages\django\core\files\storage\base.py", line 22, in open
+    return self._open(name, mode)
+           ~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\Minhaj Noushad\AppData\Roaming\Python\Python313\site-packages\django\core\files\storage\filesystem.py", line 81, in _open
+    return File(open(self.path(name), mode))
+                ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\Minhaj Noushad\\Desktop\\agapeoff\\agape\\temp\\sparky.jpg'
+2025-11-24 20:15:47,388 [INFO] django.server: "POST /admin/story_app/story/ HTTP/1.1" 302 0
+2025-11-24 20:15:47,523 [INFO] django.server: "GET /admin/story_app/story/ HTTP/1.1" 200 26707
+2025-11-24 20:15:47,686 [INFO] django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2025-11-24 20:30:04,987 [INFO] django.server: "GET /admin/ HTTP/1.1" 200 28262
+2025-11-24 20:30:08,335 [INFO] django.server: "GET /admin/story_app/story/add/ HTTP/1.1" 200 31327
+2025-11-24 20:30:08,466 [INFO] django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2025-11-24 20:31:04,927 [INFO] story_app.utils: Initializing GoogleCloudStorageUploader
+2025-11-24 20:31:04,928 [INFO] story_app.utils: GCS Bucket name: agapemin
+2025-11-24 20:31:04,929 [INFO] story_app.utils: Attempting to initialize Google Cloud Storage client
+2025-11-24 20:31:04,929 [INFO] story_app.utils: Using service account JSON from environment variable
+2025-11-24 20:31:04,929 [INFO] story_app.utils: Service account project: agape-474304
+2025-11-24 20:31:04,930 [INFO] story_app.utils: Service account email: min-528@agape-474304.iam.gserviceaccount.com
+2025-11-24 20:31:05,045 [INFO] story_app.utils: Storage client created successfully with service account credentials
+2025-11-24 20:31:05,085 [INFO] story_app.utils: GoogleCloudStorageUploader initialized successfully
+2025-11-24 20:31:05,085 [INFO] story_app.utils: Starting file upload to folder: covers
+2025-11-24 20:31:05,086 [INFO] story_app.utils: Generated filename: 992d45ad-7223-42c9-a083-60881f504bfe.jpg
+2025-11-24 20:31:05,086 [INFO] story_app.utils: Full blob path: covers/992d45ad-7223-42c9-a083-60881f504bfe.jpg
+2025-11-24 20:31:05,087 [INFO] story_app.utils: Uploading file-like object (type: ImageFieldFile)
+2025-11-24 20:31:06,589 [INFO] story_app.utils: File uploaded successfully to: covers/992d45ad-7223-42c9-a083-60881f504bfe.jpg
+2025-11-24 20:31:06,728 [WARNING] story_app.utils: Could not set legacy ACL (uniform bucket-level access may be enabled): 400 GET https://storage.googleapis.com/storage/v1/b/agapemin/o/covers%2F992d45ad-7223-42c9-a083-60881f504bfe.jpg/acl?prettyPrint=false: Cannot get legacy ACL for an object when uniform bucket-level access is enabled. Read more at https://cloud.google.com/storage/docs/uniform-bucket-level-access
+2025-11-24 20:31:06,730 [INFO] story_app.utils: File available at: https://storage.googleapis.com/agapemin/covers/992d45ad-7223-42c9-a083-60881f504bfe.jpg
+2025-11-24 20:31:06,731 [INFO] story_app.utils: Starting file upload to folder: files
+2025-11-24 20:31:06,731 [INFO] story_app.utils: Generated filename: 9cc902d7-2e7b-4d59-9ff6-6495fb7c9d8e.pdf
+2025-11-24 20:31:06,732 [INFO] story_app.utils: Full blob path: files/9cc902d7-2e7b-4d59-9ff6-6495fb7c9d8e.pdf
+2025-11-24 20:31:06,732 [INFO] story_app.utils: Uploading file-like object (type: FieldFile)
+2025-11-24 20:31:23,538 [INFO] story_app.utils: File uploaded successfully to: files/9cc902d7-2e7b-4d59-9ff6-6495fb7c9d8e.pdf
+2025-11-24 20:31:23,716 [WARNING] story_app.utils: Could not set legacy ACL (uniform bucket-level access may be enabled): 400 GET https://storage.googleapis.com/storage/v1/b/agapemin/o/files%2F9cc902d7-2e7b-4d59-9ff6-6495fb7c9d8e.pdf/acl?prettyPrint=false: Cannot get legacy ACL for an object when uniform bucket-level access is enabled. Read more at https://cloud.google.com/storage/docs/uniform-bucket-level-access
+2025-11-24 20:31:23,717 [INFO] story_app.utils: File available at: https://storage.googleapis.com/agapemin/files/9cc902d7-2e7b-4d59-9ff6-6495fb7c9d8e.pdf
+2025-11-24 20:31:23,718 [INFO] story_app.utils: Initializing TextToSpeechGenerator
+2025-11-24 20:31:23,719 [INFO] story_app.utils: Attempting to initialize Google Cloud Text-to-Speech client
+2025-11-24 20:31:23,719 [INFO] story_app.utils: Using service account JSON from environment variable for TTS
+2025-11-24 20:31:23,719 [INFO] story_app.utils: TTS Service account project: agape-474304
+2025-11-24 20:31:23,720 [INFO] story_app.utils: TTS Service account email: min-528@agape-474304.iam.gserviceaccount.com
+2025-11-24 20:31:23,759 [INFO] story_app.utils: TTS client created successfully with service account credentials
+2025-11-24 20:31:23,800 [INFO] story_app.utils: TTS client initialized, configuring voice and audio settings
+2025-11-24 20:31:23,806 [INFO] story_app.utils: Voice configured: en-US-Standard-F (Female)
+2025-11-24 20:31:23,807 [INFO] story_app.utils: Audio config set: MP3 format, normal speed and pitch
+2025-11-24 20:31:23,807 [INFO] story_app.utils: TextToSpeechGenerator initialized successfully
+2025-11-24 20:31:23,808 [INFO] story_app.utils: Generating audio for story: fgfdf
+2025-11-24 20:31:23,808 [INFO] story_app.utils: Summary length: 15752 characters
+2025-11-24 20:31:23,808 [INFO] story_app.utils: Generated safe filename: fgfdf_audio.mp3
+2025-11-24 20:31:23,808 [INFO] story_app.utils: Starting audio generation. Text length: 15752 characters
+2025-11-24 20:31:23,808 [WARNING] story_app.utils: Text too long (15890 bytes), truncating to fit 4900 byte limit
+2025-11-24 20:31:23,808 [INFO] story_app.utils: Truncated text is now 4903 bytes
+2025-11-24 20:31:23,809 [INFO] story_app.utils: Calling Google Cloud TTS API...
+2025-11-24 20:31:23,810 [INFO] story_app.utils: Voice: en-US-Standard-F, Language: en-US
+2025-11-24 20:31:23,810 [INFO] story_app.utils: TTS API attempt 1/3
+2025-11-24 20:31:35,849 [INFO] story_app.utils: TTS successful. Audio size: 2465088 bytes
+2025-11-24 20:31:35,854 [INFO] story_app.utils: Uploading audio directly to GCS
+2025-11-24 20:31:35,854 [INFO] story_app.utils: Initializing GoogleCloudStorageUploader
+2025-11-24 20:31:35,854 [INFO] story_app.utils: GCS Bucket name: agapemin
+2025-11-24 20:31:35,855 [INFO] story_app.utils: Attempting to initialize Google Cloud Storage client
+2025-11-24 20:31:35,855 [INFO] story_app.utils: Using service account JSON from environment variable
+2025-11-24 20:31:35,855 [INFO] story_app.utils: Service account project: agape-474304
+2025-11-24 20:31:35,855 [INFO] story_app.utils: Service account email: min-528@agape-474304.iam.gserviceaccount.com
+2025-11-24 20:31:35,891 [INFO] story_app.utils: Storage client created successfully with service account credentials
+2025-11-24 20:31:35,892 [INFO] story_app.utils: GoogleCloudStorageUploader initialized successfully
+2025-11-24 20:31:39,417 [WARNING] story_app.utils: Could not make audio public (bucket may use uniform access): 400 GET https://storage.googleapis.com/storage/v1/b/agapemin/o/audio%2Ffgfdf_audio.mp3/acl?prettyPrint=false: Cannot get legacy ACL for an object when uniform bucket-level access is enabled. Read more at https://cloud.google.com/storage/docs/uniform-bucket-level-access
+2025-11-24 20:31:39,418 [INFO] story_app.utils: Audio uploaded successfully: https://storage.googleapis.com/agapemin/audio/fgfdf_audio.mp3
+2025-11-24 20:31:39,418 [INFO] story_app.utils: Story audio generation complete for: fgfdf
+2025-11-24 20:31:39,677 [WARNING] story_app.middleware: Slow request: POST /admin/story_app/story/add/ took 35.69 seconds
+2025-11-24 20:31:39,678 [INFO] django.server: "POST /admin/story_app/story/add/ HTTP/1.1" 302 0
+2025-11-24 20:31:39,798 [INFO] django.server: "GET /admin/story_app/story/ HTTP/1.1" 200 27661
+2025-11-24 20:31:39,930 [INFO] django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2025-11-24 20:52:18,668 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\story_app\utils.py changed, reloading.
+2025-11-24 20:52:24,447 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-24 20:52:46,457 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\story_app\utils.py changed, reloading.
+2025-11-24 20:52:49,235 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
