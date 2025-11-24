@@ -19,13 +19,16 @@ class GoogleCloudStorageUploader:
     """Handle file uploads to Google Cloud Storage"""
     
     def __init__(self):
+        logger.info("Initializing GoogleCloudStorageUploader")
         self.bucket_name = getattr(settings, 'GCS_BUCKET_NAME', 'your-stories-bucket')
+        logger.info(f"GCS Bucket name: {self.bucket_name}")
         self.client = self._get_storage_client()
         self.bucket = self.client.bucket(self.bucket_name)
+        logger.info("GoogleCloudStorageUploader initialized successfully")
     
     def _get_storage_client(self):
         """Initialize Google Cloud Storage client with proper credentials"""
-
+        logger.info("Attempting to initialize Google Cloud Storage client")
         
         # Method 1: Use service account file path from environment
         credentials_path = getattr(settings, 'GOOGLE_APPLICATION_CREDENTIALS', None)
@@ -45,17 +48,21 @@ class GoogleCloudStorageUploader:
                 
                 # Parse JSON and create credentials
                 service_account_info = json.loads(service_account_json)
-
+                logger.info(f"Service account project: {service_account_info.get('project_id', 'Unknown')}")
+                logger.info(f"Service account email: {service_account_info.get('client_email', 'Unknown')}")
                 credentials = service_account.Credentials.from_service_account_info(service_account_info)
-
+                logger.info("Storage client created successfully with service account credentials")
                 return storage.Client(credentials=credentials)
             except Exception as e:
                 logger.error(f"Error parsing service account JSON: {e}", exc_info=True)
                 print(f"Error parsing service account JSON: {e}")
         
         # Method 3: Use default credentials (if running on GCP or with gcloud auth)
+        logger.info("Attempting to use default credentials")
         try:
-            return storage.Client()
+            client = storage.Client()
+            logger.info("Storage client created successfully with default credentials")
+            return client
         except Exception as e:
             logger.error(f"Failed to initialize Google Cloud Storage client: {e}", exc_info=True)
             raise ValueError(
@@ -75,30 +82,37 @@ class GoogleCloudStorageUploader:
         Returns:
             Public URL of the uploaded file
         """
-
+        logger.info(f"Starting file upload to folder: {folder}")
         
         if not filename:
             # Generate unique filename with original extension
             original_name = getattr(file, 'name', 'file')
             extension = os.path.splitext(original_name)[1]
             filename = f"{uuid.uuid4()}{extension}"
-
+            logger.info(f"Generated filename: {filename}")
+        else:
+            logger.info(f"Using provided filename: {filename}")
         
         # Ensure folder ends with /
         if not folder.endswith('/'):
             folder += '/'
             
         blob_name = f"{folder}{filename}"
-
+        logger.info(f"Full blob path: {blob_name}")
         blob = self.bucket.blob(blob_name)
         
         # Upload the file
         try:
             if isinstance(file, (InMemoryUploadedFile, TemporaryUploadedFile)):
+                logger.info(f"Uploading Django uploaded file (type: {type(file).__name__})")
                 file.seek(0)  # Reset file pointer
-            blob.upload_from_file(file)
+                blob.upload_from_file(file)
+            else:
+                # For file paths or file-like objects
+                logger.info(f"Uploading file-like object (type: {type(file).__name__})")
+                blob.upload_from_file(file)
             
-
+            logger.info(f"File uploaded successfully to: {blob_name}")
         except Exception as e:
             logger.error(f"Failed to upload file to {blob_name}: {e}", exc_info=True)
             raise
@@ -107,11 +121,14 @@ class GoogleCloudStorageUploader:
         # Try to make public, but don't fail if uniform bucket-level access is enabled
         try:
             blob.make_public()
+            logger.info(f"File made public: {blob_name}")
         except Exception as e:
             logger.warning(f"Could not set legacy ACL (uniform bucket-level access may be enabled): {e}")
             print(f"Note: Could not set legacy ACL (uniform bucket-level access may be enabled): {e}")
         
-        return blob.public_url
+        public_url = blob.public_url
+        logger.info(f"File available at: {public_url}")
+        return public_url
     
     def upload_cover_image(self, image_file) -> str:
         """Upload cover image to covers/ folder"""
@@ -130,21 +147,26 @@ class TextToSpeechGenerator:
     """Generate audio from text using Google Cloud Text-to-Speech API"""
     
     def __init__(self):
+        logger.info("Initializing TextToSpeechGenerator")
         self.client = self._get_tts_client()
+        logger.info("TTS client initialized, configuring voice and audio settings")
         self.voice = texttospeech.VoiceSelectionParams(
             language_code="en-US",
-            name="en-US-Standard-F",
+            name="en-US-Standard-F",  # Standard Female voice (faster, more reliable)
             ssml_gender=texttospeech.SsmlVoiceGender.FEMALE,
         )
+        logger.info("Voice configured: en-US-Standard-F (Female)")
         self.audio_config = texttospeech.AudioConfig(
             audio_encoding=texttospeech.AudioEncoding.MP3,
-            speaking_rate=1.0,
-            pitch=0.0,
+            speaking_rate=1.0,  # Normal speed
+            pitch=0.0,  # Normal pitch
         )
+        logger.info("Audio config set: MP3 format, normal speed and pitch")
+        logger.info("TextToSpeechGenerator initialized successfully")
     
     def _get_tts_client(self):
         """Initialize Google Cloud Text-to-Speech client with proper credentials"""
-
+        logger.info("Attempting to initialize Google Cloud Text-to-Speech client")
         
         # Use service account JSON content from environment
         service_account_json = getattr(settings, 'GOOGLE_SERVICE_ACCOUNT_JSON', None)
@@ -158,17 +180,21 @@ class TextToSpeechGenerator:
                 
                 # Parse JSON and create credentials
                 service_account_info = json.loads(service_account_json)
-
+                logger.info(f"TTS Service account project: {service_account_info.get('project_id', 'Unknown')}")
+                logger.info(f"TTS Service account email: {service_account_info.get('client_email', 'Unknown')}")
                 credentials = service_account.Credentials.from_service_account_info(service_account_info)
-
+                logger.info("TTS client created successfully with service account credentials")
                 return texttospeech.TextToSpeechClient(credentials=credentials)
             except Exception as e:
                 logger.error(f"Error creating TTS client with service account: {e}", exc_info=True)
                 print(f"Error creating TTS client with service account: {e}")
         
         # Fallback to default credentials
+        logger.info("Attempting to use default credentials for TTS")
         try:
-            return texttospeech.TextToSpeechClient()
+            client = texttospeech.TextToSpeechClient()
+            logger.info("TTS client created successfully with default credentials")
+            return client
         except Exception as e:
             logger.error(f"Failed to initialize Google TTS client: {e}", exc_info=True)
             raise ValueError(f"Unable to initialize Google TTS client: {e}")
@@ -178,7 +204,7 @@ class TextToSpeechGenerator:
         Generate audio file from text using Google TTS and upload directly to GCS
         Safe version that won't crash production
         """
-
+        logger.info(f"Starting audio generation. Text length: {len(text)} characters")
         
         # Input validation
         if not text or not text.strip():
@@ -201,32 +227,35 @@ class TextToSpeechGenerator:
         
         if not filename:
             filename = f"audio_{uuid.uuid4().hex}.mp3"
+            logger.info(f"Generated audio filename: {filename}")
         elif not filename.endswith('.mp3'):
             filename = filename.rsplit('.', 1)[0] + '.mp3'
         
         try:
             # TTS Generation with retries
             synthesis_input = texttospeech.SynthesisInput(text=text)
-
+            logger.info("Calling Google Cloud TTS API...")
+            logger.info(f"Voice: {self.voice.name}, Language: {self.voice.language_code}")
             
             response = None
             max_retries = 3
             for attempt in range(max_retries):
                 try:
-
+                    logger.info(f"TTS API attempt {attempt + 1}/{max_retries}")
                     response = self.client.synthesize_speech(
                         input=synthesis_input,
                         voice=self.voice,
                         audio_config=self.audio_config,
                         timeout=90.0
                     )
+                    logger.info(f"TTS API call successful. Audio content size: {len(response.audio_content)} bytes")
 
                     break
                 except Exception as e:
                     logger.warning(f"TTS attempt {attempt + 1} failed: {e}")
                     if attempt < max_retries - 1:
                         wait_time = 2 ** attempt
-
+                        logger.warning(f"TTS API attempt {attempt + 1} failed: {e}. Retrying in {wait_time}s...")
                         time.sleep(wait_time)
                     else:
                         logger.error(f"All TTS attempts failed: {e}")
@@ -238,7 +267,7 @@ class TextToSpeechGenerator:
             
             # Direct GCS Upload (replaces temp file logic)
             try:
-
+                logger.info("Uploading audio file to Google Cloud Storage")
                 uploader = GoogleCloudStorageUploader()
                 
                 # Check if bucket is accessible
@@ -262,10 +291,13 @@ class TextToSpeechGenerator:
                 # Make public (optional, don't fail if it doesn't work)
                 try:
                     blob.make_public()
+                    logger.info(f"Audio made public: audio/{filename}")
                 except Exception as acl_error:
                     logger.warning(f"Could not make audio public (bucket may use uniform access): {acl_error}")
                 
-                return blob.public_url
+                public_url = blob.public_url
+                logger.info(f"Audio file uploaded successfully: {public_url}")
+                return public_url
                 
             except Exception as upload_error:
                 logger.error(f"Failed to upload audio to GCS: {upload_error}")
@@ -286,7 +318,8 @@ class TextToSpeechGenerator:
         Returns:
             Public URL of the uploaded audio file, or None if generation fails
         """
-
+        logger.info(f"Generating audio for story: {story_title}")
+        logger.info(f"Summary length: {len(story_summary)} characters")
         
         # Validate inputs
         if not story_summary or not story_summary.strip():
@@ -306,8 +339,10 @@ class TextToSpeechGenerator:
                 safe_title = "story"
             
             filename = f"{safe_title}_audio.mp3"
+            logger.info(f"Generated safe filename: {filename}")
             
             result = self.generate_audio_from_text(story_summary, filename)
+            logger.info(f"Story audio generation complete for: {story_title}")
             
             return result
             

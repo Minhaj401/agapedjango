@@ -1129,3 +1129,16 @@ FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\Minhaj Noush
 2025-11-24 20:52:24,447 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
 2025-11-24 20:52:46,457 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\story_app\utils.py changed, reloading.
 2025-11-24 20:52:49,235 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-24 20:55:24,322 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\story_app\utils.py changed, reloading.
+2025-11-24 20:55:26,924 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-24 20:56:00,959 [INFO] django.server: "GET /admin/story_app/story/ HTTP/1.1" 200 27101
+2025-11-24 20:56:12,462 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\story_app\utils.py changed, reloading.
+2025-11-24 20:56:15,344 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-24 20:56:41,648 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\story_app\utils.py changed, reloading.
+2025-11-24 20:56:43,813 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-24 20:57:03,577 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\story_app\utils.py changed, reloading.
+2025-11-24 20:57:05,435 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-24 20:57:44,760 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\story_app\utils.py changed, reloading.
+2025-11-24 20:57:46,042 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-24 20:57:57,064 [INFO] django.utils.autoreload: C:\Users\Minhaj Noushad\Desktop\agapeoff\agape\story_app\utils.py changed, reloading.
+2025-11-24 20:57:59,415 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
