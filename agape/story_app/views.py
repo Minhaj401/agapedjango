@@ -37,9 +37,6 @@ class StoryListView(generics.ListAPIView):
         context = super().get_serializer_context()
         context['request'] = self.request
         return context
-    
-    
-
 
 
 class StoryDetailView(generics.RetrieveAPIView):
@@ -55,8 +52,3 @@ class StoryDetailView(generics.RetrieveAPIView):
         context = super().get_serializer_context()
         context['request'] = self.request
         return context
-    
-
-
-
-

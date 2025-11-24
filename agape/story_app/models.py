@@ -77,10 +77,10 @@ class Story(models.Model):
                         tts_generator = TextToSpeechGenerator()
                         self.audiofile = tts_generator.generate_story_audio(source_text, self.title)
                     except Exception as e:
-                        print(f"Error generating audio: {e}")
+                        pass  # Error already logged by TTS generator
                     
         except Exception as e:
-            print(f"Error uploading files: {e}")
+            pass  # Error already logged by uploader
     
     def _cleanup_temp_files(self):
         """Clean up temporary uploaded files"""

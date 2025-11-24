@@ -55,7 +55,6 @@ class GoogleCloudStorageUploader:
                 return storage.Client(credentials=credentials)
             except Exception as e:
                 logger.error(f"Error parsing service account JSON: {e}", exc_info=True)
-                print(f"Error parsing service account JSON: {e}")
         
         # Method 3: Use default credentials (if running on GCP or with gcloud auth)
         logger.info("Attempting to use default credentials")
@@ -124,7 +123,6 @@ class GoogleCloudStorageUploader:
             logger.info(f"File made public: {blob_name}")
         except Exception as e:
             logger.warning(f"Could not set legacy ACL (uniform bucket-level access may be enabled): {e}")
-            print(f"Note: Could not set legacy ACL (uniform bucket-level access may be enabled): {e}")
         
         public_url = blob.public_url
         logger.info(f"File available at: {public_url}")
@@ -187,7 +185,6 @@ class TextToSpeechGenerator:
                 return texttospeech.TextToSpeechClient(credentials=credentials)
             except Exception as e:
                 logger.error(f"Error creating TTS client with service account: {e}", exc_info=True)
-                print(f"Error creating TTS client with service account: {e}")
         
         # Fallback to default credentials
         logger.info("Attempting to use default credentials for TTS")
